@@ -1,0 +1,428 @@
+[
+  {
+    "name": "fakeauid",
+    "value": "a70e76ec3f762c06b83ebfb8cbdeca79",
+    "domain": "playerok.com",
+    "path": "/",
+    "expires": 1798385365.489508,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "need_page_reload",
+    "value": "false",
+    "domain": "playerok.com",
+    "path": "/",
+    "expires": 1798385365.547752,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "stel_ssid",
+    "value": "5f7885441b08b35418_16543894287934298134",
+    "domain": "telegram.org",
+    "path": "/",
+    "expires": 1763865366.363009,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "auid",
+    "value": "1f0c7b81-7e02-6200-6e3b-df3f2942ada2",
+    "domain": "playerok.com",
+    "path": "/",
+    "expires": 1795361393.439326,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "need_verification",
+    "value": "true",
+    "domain": "playerok.com",
+    "path": "/",
+    "expires": 1795361487.741594,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cf_clearance",
+    "value": "RpzRCfBR_xHwP3rKwSfcUBw15cc6xGEEHiA7R0SY0b4-1763825394-1.2.1.1-y2Z2fDU9HBlvhcOf.JF2yYHZDtiLEveCEAGnSyi3RFgxZjLoRkjWYtaTwWzZYZz5N44MFVG5xTA6yWo8Eh_CvGpTNjSP7toGt5PaF2P5lmrDMObPCu5faIG3PhCrQviUd3ssybYcdeYQ.yUX9_1NYMqkAOWHEmS0mj8nsTT42a4ulNvRJbPvES4ke17UfVTtf.wytpN60vzLakOgJwdYnjsm2VaFjAyAzIfeiycYstI",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1795361394.334549,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://playerok.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.1136216807.1763825395",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1798385486.010946,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "remixlang",
+    "value": "0",
+    "domain": ".vk.com",
+    "path": "/",
+    "expires": 1795414409.901777,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "remixstlid",
+    "value": "9081729760274353404_hXUEoOkEVTitmDpBfiOsoHJ8P0hzUG7b43DyyHov02H",
+    "domain": ".vk.com",
+    "path": "/",
+    "expires": 1795361394.902031,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "prcl",
+    "value": "5e7f13ddc318ee",
+    "domain": ".vk.com",
+    "path": "/",
+    "expires": 1763908194.902332,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tmr_lvid",
+    "value": "1185191505a12f325d7d766f9fad1493",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1792596686,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tmr_lvidTS",
+    "value": "1763825395460",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1792596686,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ttp",
+    "value": "35q6kLhoq6oj7psJL5ajI3JBASJ",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "expires": 1797521486.329711,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ym_uid",
+    "value": "176382539658097597",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1795361396,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ym_d",
+    "value": "1763825396",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1795361396,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "domain_sid",
+    "value": "u-dxoXQiRtM8hgvf4iPl5%3A1763825396360",
+    "domain": "playerok.com",
+    "path": "/",
+    "expires": 1764430196.360741,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "yabs-sid",
+    "value": "577236161763825396",
+    "domain": "mc.yandex.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "i",
+    "value": "QxIWa51O0NeHV6CQxeKrzkhUCRTsAmYddL+GhsrjErPAK7R/GQhcUicU39+Ll4QW3RbDdJNVgVNdidWnchhaT2lascs=",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1798385396.422636,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yandexuid",
+    "value": "9853460201763825396",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1798385396.42276,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yuidss",
+    "value": "9853460201763825396",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1798385396.422838,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ymex",
+    "value": "2079185396.yrts.1763825396#2079185396.yrtsi.1763825396",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1795361396,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "receive-cookie-deprecation",
+    "value": "1",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1795361486,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://playerok.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "_ym_isad",
+    "value": "2",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1763897396,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ym_visorc",
+    "value": "b",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1763827286,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_tt_enable_cookie",
+    "value": "1",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1797521486,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ttp",
+    "value": "01KAP2ZPB9DF2P7NH0KEKMKT9V_.tt.1",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1797521486,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.1269396229.1763825396.648324687.1763825419.1763825418",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1771601396,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUmHhw15C1VZjoQuLlWY5-vbcjA-KHQkPeUBzAx_d2nMCZfXhRn-YSmMKvo_",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1798385418.818177,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "token",
+    "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxZjBjNWU1MC01NTg0LTY5MjAtNTEzYi03YzBkOWFhYjJkYmEiLCJpZGVudGl0eSI6IjFmMGM1ZTgwLTI2NGEtNjQ0MC1kYzBkLTRhMzYwNjQ5M2YyYSIsInJvbGUiOiJVU0VSIiwidiI6MSwiaWF0IjoxNzYzODI1NDc2LCJleHAiOjE3OTUzNjE0NzZ9.WzdE605WRijWPfsPCmKaWZ23qv7ZvWQyvbLxaiHAm3Y",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1795361476.023093,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ws_url",
+    "value": "wss%3A%2F%2Fws.playerok.com%2Fgraphql",
+    "domain": "playerok.com",
+    "path": "/",
+    "expires": 1763825776,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__ddg9_",
+    "value": "62.89.208.31",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1763826687.0093,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__ddg1_",
+    "value": "5rhvHCSsZ7YP0GPZYgFx",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1795361475.768665,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_JVXCH40TY4",
+    "value": "GS2.1.s1763825394$o1$g1$t1763825486$j54$l0$h0",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1798385486.05635,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cid",
+    "value": "ASNr-81GzCTAN0YwpeTFUQg",
+    "domain": ".adriver.ru",
+    "path": "/",
+    "expires": 1798385486.396787,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bh",
+    "value": "EiciQ2hyb21pdW0iO3Y9IjE0MSIsICJOb3Q/QV9CcmFuZCI7dj0iOCIaA3g4NiINMTQxLjAuNzM5MC4zNyoCPzA6CSJXaW5kb3dzIkIEMTAuMEoCNjRSNiJDaHJvbWl1bSI7dj0iMTQxLjAuNzM5MC4zNyIsIk5vdD9BX0JyYW5kIjt2PSI4LjAuMC4wImDOrofJBmoe3Mrh/wiS2KGxA5/P4eoD+/rw5w3r//32D5vazYcI",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1798385486,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__ddg8_",
+    "value": "tdniKrCyPltDVqQ8",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1763826687.008882,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__ddg10_",
+    "value": "1763825487",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1763826687.009097,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tmr_detect",
+    "value": "0%7C1763825488575",
+    "domain": "playerok.com",
+    "path": "/",
+    "expires": 1763911888,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttcsid",
+    "value": "1763825408366::903V0G9y3ZE3T_8oN15T.1.1763825499357.0",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1797521499,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttcsid_D3OFSBRC77UED4260FFG",
+    "value": "1763825408365::AzTYAbI4-aubq1WQ1euT.1.1763825499358.0",
+    "domain": ".playerok.com",
+    "path": "/",
+    "expires": 1797521499,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "PVID",
+    "value": "2gBq9f3MuTYa00002w1rTKIa:::0-0-0-e3c2fb3-0-e3c301d:CAASEI3kTJ1JjSFJmpDYzIB_f54aYNJtG_PbdrhA0BIH-w1LDxrtTIqkZExkExjFi8-HUcHLpQY29pp2nbSge2w52F_68c-ORPbLOi7CaIe9338w88JoOM9OfVT4UwOXkOIydPamjPnr8sDdBLMUGYbAN9dS1g",
+    "domain": "top-fwz1.mail.ru",
+    "path": "/",
+    "expires": 1795447900.990763,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://playerok.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "VID",
+    "value": "2gBq9f3MuTYa00002w1rTKIa:::0-0-0-e3c2fb3-0-e3c301d:CAASEI3kTJ1JjSFJmpDYzIB_f54aYNJtG_PbdrhA0BIH-w1LDxrtTIqkZExkExjFi8-HUcHLpQY29pp2nbSge2w52F_68c-ORPbLOi7CaIe9338w88JoOM9OfVT4UwOXkOIydPamjPnr8sDdBLMUGYbAN9dS1g",
+    "domain": ".mail.ru",
+    "path": "/",
+    "expires": 1795447900.991209,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

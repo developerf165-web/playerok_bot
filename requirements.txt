@@ -1,0 +1,7 @@
+aiogram
+python-dotenv
+asyncpg
+sqlalchemy
+playwright
+alembic
+cryptography
