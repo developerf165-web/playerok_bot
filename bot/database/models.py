@@ -37,6 +37,7 @@ class Account(Base):
     __tablename__ = 'accounts'
 
     id: Mapped[int] = mapped_column(primary_key=True, autoincrement=True)
+    user_id: Mapped[int] = mapped_column(BigInteger)
     name: Mapped[str] = mapped_column(String)
     cookie_data: Mapped[str] = mapped_column(Text)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)

@@ -1,9 +1,28 @@
+"""
+Состояния для FSM (Finite State Machine)
+"""
 from aiogram.fsm.state import State, StatesGroup
 
+
 class AddAccountSG(StatesGroup):
-    waiting_for_name = State()   # Интизории номи аккаунт
-    waiting_for_email = State()  # Интизории почта
-    waiting_for_code = State()   # Интизории коди тасдиқ аз Gmail
+    """Состояния для добавления аккаунта"""
+    waiting_for_email = State()  # Ожидание ввода email
+    waiting_for_code = State()   # Ожидание ввода кода верификации
+
 
 class AddProxySG(StatesGroup):
-    waiting_for_proxy = State() # Интизории сатри прокси
+    """Состояния для добавления прокси"""
+    waiting_for_proxy = State()  # Ожидание данных прокси
+
+
+class ConfigureAutoReplySG(StatesGroup):
+    """Состояния для настройки авто-ответа"""
+    waiting_for_account_select = State()  # Выбор аккаунта
+    waiting_for_welcome_text = State()     # Ввод текста приветствия
+
+
+class AddAutoItemSG(StatesGroup):
+    """Состояния для добавления авто-товара"""
+    waiting_for_trigger_word = State()  # Ввод ключевого слова
+    waiting_for_item_name = State()     # Ввод названия товара
+    waiting_for_keys = State()          # Ввод ключей/кодов

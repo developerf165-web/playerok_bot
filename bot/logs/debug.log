@@ -1,1027 +1,313 @@
-2025-11-22 20:19:13 | INFO | Пользователь 7217885105 открыл список аккаунтов
-2025-11-22 20:19:15 | INFO | Пользователь 7217885105 начал процесс добавления аккаунта
-2025-11-22 20:19:20 | INFO | Пользователь 7217885105 ввел имя аккаунта: main
-2025-11-22 20:19:38 | INFO | Пользователь 7217885105 ввел email: developerf165@gmail.com
-2025-11-22 20:19:38 | INFO | 🚀 Начало новой сессии: USER_ID=7217885105, SESSION=add_account
-2025-11-22 20:19:38 | INFO | [ШАГ 1] 🔧 Запуск Playwright...
-2025-11-22 20:19:39 | INFO | [ШАГ 2] 🌐 Открытие браузера (headless=False)...
-2025-11-22 20:19:39 | INFO | [ШАГ 3] ⚙️ Создание контекста с stealth настройками...
-2025-11-22 20:19:39 | INFO | [ШАГ 4] 📄 Открытие новой страницы...
-2025-11-22 20:19:40 | INFO | [ШАГ 5] 👂 Прослушивание консоли браузера активировано
-2025-11-22 20:19:40 | INFO | [ШАГ 6] 🌐 Запись сетевых запросов активирована
-2025-11-22 20:19:40 | INFO | [ШАГ 7] ✅ Браузер успешно открыт!
-2025-11-22 20:19:40 | INFO | [ШАГ 8] 🔗 Переход на: https://playerok.com/profile/auth
-2025-11-22 20:19:40 | DEBUG | [ШАГ 9] 📤 REQUEST: GET https://playerok.com/profile/auth
-2025-11-22 20:19:41 | DEBUG | [ШАГ 10] 📥 RESPONSE: ✅ 200 | https://playerok.com/profile/auth
-2025-11-22 20:19:42 | DEBUG | [ШАГ 11] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f2dbebe812455511.css
-2025-11-22 20:19:42 | DEBUG | [ШАГ 12] 📤 REQUEST: GET https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap
-2025-11-22 20:19:42 | DEBUG | [ШАГ 13] 📤 REQUEST: GET https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap
-2025-11-22 20:19:42 | DEBUG | [ШАГ 14] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/95e4ae0d049a7b80.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 15] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4b3b9877739fbf2a.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 16] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5ecfc164c37f3b92.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 17] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c110a1d691e80628.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 18] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6e2c6b2e2652670d.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 19] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9bea95d5a28a90fd.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 20] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/fdd24bf8fcd77437.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 21] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a35adccf070f3d19.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 22] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/72a8bab0db42c774.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 23] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/59062a45ad74bab1.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 24] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bad866fc52feecbe.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 25] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d93c829e1ca2d881.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 26] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/51b3a25cf0d963c4.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 27] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9e9b1dd984ca8888.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 28] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/797f5ff989b38e6a.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 29] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1573cbf6348b7cb5.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 30] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/962bea04429e88f1.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 31] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/7e685f1778d3f3d7.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 32] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bdc812ed03240f5f.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 33] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/12c4985ef155b547.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 34] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e465f6f325e7224.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 35] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a8e1a3e3cd788872.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 36] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ab68b917b3133774.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 37] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ed99f275cc1739b3.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 38] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/e42021a8d8a608b6.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 39] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/48b947796c851a90.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 40] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c096637ec9cb5d5d.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 41] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/29bf70feb90b2695.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 42] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/eb788547c3844573.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 43] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c5b50c2783d39ff9.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 44] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-b7061ba27d07b607.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 45] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ef4fe26c5dd22565.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 46] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/30a9cbe42cf95f4e.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 47] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f83d76cd4e62106d.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 48] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/25103e6c2e2787e6.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 49] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/0ec62e1035050d43.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 50] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d4b6bd4988b5947c.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 51] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e68d6687c468e3e.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 52] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/87d9aa976a7be6ac.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 53] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2c5562f9fa86e803.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 54] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2c1d4aca8de05551.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 55] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/701c7e13def470d3.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 56] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-1144c0f1dcf9b159.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 57] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_ssgManifest.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 58] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_buildManifest.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 59] 📤 REQUEST: GET https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
-2025-11-22 20:19:42 | DEBUG | [ШАГ 60] 📤 REQUEST: GET https://telegram.org/js/pixel.js
-2025-11-22 20:19:42 | DEBUG | [ШАГ 61] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/f2dbebe812455511.css
-2025-11-22 20:19:42 | DEBUG | [ШАГ 62] 📥 RESPONSE: ✅ 200 | https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap
-2025-11-22 20:19:42 | DEBUG | [ШАГ 63] 📥 RESPONSE: ✅ 200 | https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap
-2025-11-22 20:19:42 | DEBUG | [ШАГ 64] 📤 REQUEST: GET https://playerok.com/profile/auth
-2025-11-22 20:19:43 | DEBUG | [ШАГ 65] 📥 RESPONSE: ✅ 200 | https://playerok.com/profile/auth
-2025-11-22 20:19:43 | DEBUG | [ШАГ 66] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f2dbebe812455511.css
-2025-11-22 20:19:43 | DEBUG | [ШАГ 67] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/f2dbebe812455511.css
-2025-11-22 20:19:43 | DEBUG | [ШАГ 68] 📤 REQUEST: GET https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap
-2025-11-22 20:19:43 | DEBUG | [ШАГ 69] 📥 RESPONSE: ✅ 200 | https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap
-2025-11-22 20:19:43 | DEBUG | [ШАГ 70] 📤 REQUEST: GET https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap
-2025-11-22 20:19:43 | DEBUG | [ШАГ 71] 📥 RESPONSE: ✅ 200 | https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap
-2025-11-22 20:19:43 | DEBUG | [ШАГ 72] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/95e4ae0d049a7b80.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 73] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4b3b9877739fbf2a.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 74] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5ecfc164c37f3b92.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 75] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c110a1d691e80628.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 76] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6e2c6b2e2652670d.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 77] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9bea95d5a28a90fd.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 78] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/fdd24bf8fcd77437.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 79] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a35adccf070f3d19.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 80] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/72a8bab0db42c774.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 81] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/59062a45ad74bab1.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 82] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bad866fc52feecbe.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 83] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d93c829e1ca2d881.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 84] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/51b3a25cf0d963c4.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 85] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9e9b1dd984ca8888.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 86] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/797f5ff989b38e6a.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 87] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1573cbf6348b7cb5.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 88] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/962bea04429e88f1.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 89] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/7e685f1778d3f3d7.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 90] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bdc812ed03240f5f.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 91] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/12c4985ef155b547.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 92] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e465f6f325e7224.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 93] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a8e1a3e3cd788872.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 94] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ab68b917b3133774.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 95] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ed99f275cc1739b3.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 96] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/e42021a8d8a608b6.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 97] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/48b947796c851a90.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 98] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c096637ec9cb5d5d.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 99] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/29bf70feb90b2695.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 100] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/eb788547c3844573.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 101] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c5b50c2783d39ff9.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 102] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-b7061ba27d07b607.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 103] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ef4fe26c5dd22565.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 104] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/30a9cbe42cf95f4e.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 105] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f83d76cd4e62106d.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 106] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/25103e6c2e2787e6.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 107] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/0ec62e1035050d43.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 108] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d4b6bd4988b5947c.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 109] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e68d6687c468e3e.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 110] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/87d9aa976a7be6ac.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 111] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2c5562f9fa86e803.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 112] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2c1d4aca8de05551.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 113] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/701c7e13def470d3.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 114] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-1144c0f1dcf9b159.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 115] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_ssgManifest.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 116] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_buildManifest.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 117] 📤 REQUEST: GET https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
-2025-11-22 20:19:43 | DEBUG | [ШАГ 118] 📤 REQUEST: GET https://telegram.org/js/pixel.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 119] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/95e4ae0d049a7b80.js
-2025-11-22 20:19:43 | DEBUG | [ШАГ 120] 📥 RESPONSE: ✅ 200 | https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
-2025-11-22 20:19:44 | DEBUG | [ШАГ 121] 📥 RESPONSE: ✅ 200 | https://telegram.org/js/pixel.js
-2025-11-22 20:19:44 | DEBUG | [ШАГ 122] 📤 REQUEST: POST https://telegram.org/pxl
-2025-11-22 20:19:44 | DEBUG | [ШАГ 123] 📥 RESPONSE: ✅ 200 | https://telegram.org/pxl
-2025-11-22 20:19:44 | DEBUG | [ШАГ 124] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4b3b9877739fbf2a.js
-2025-11-22 20:19:44 | DEBUG | [ШАГ 125] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5ecfc164c37f3b92.js
-2025-11-22 20:19:45 | DEBUG | [ШАГ 126] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/c110a1d691e80628.js
-2025-11-22 20:19:45 | DEBUG | [ШАГ 127] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/6e2c6b2e2652670d.js
-2025-11-22 20:19:45 | DEBUG | [ШАГ 128] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/9bea95d5a28a90fd.js
-2025-11-22 20:19:45 | DEBUG | [ШАГ 129] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/a35adccf070f3d19.js
-2025-11-22 20:19:46 | DEBUG | [ШАГ 130] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/fdd24bf8fcd77437.js
-2025-11-22 20:19:46 | DEBUG | [ШАГ 131] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/72a8bab0db42c774.js
-2025-11-22 20:19:46 | DEBUG | [ШАГ 132] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/59062a45ad74bab1.js
-2025-11-22 20:19:46 | DEBUG | [ШАГ 133] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/bad866fc52feecbe.js
-2025-11-22 20:19:47 | DEBUG | [ШАГ 134] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d93c829e1ca2d881.js
-2025-11-22 20:19:47 | DEBUG | [ШАГ 135] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/51b3a25cf0d963c4.js
-2025-11-22 20:19:47 | DEBUG | [ШАГ 136] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/9e9b1dd984ca8888.js
-2025-11-22 20:19:48 | DEBUG | [ШАГ 137] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/797f5ff989b38e6a.js
-2025-11-22 20:19:49 | DEBUG | [ШАГ 138] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1573cbf6348b7cb5.js
-2025-11-22 20:19:50 | DEBUG | [ШАГ 139] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/962bea04429e88f1.js
-2025-11-22 20:19:50 | DEBUG | [ШАГ 140] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/7e685f1778d3f3d7.js
-2025-11-22 20:19:51 | DEBUG | [ШАГ 141] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/bdc812ed03240f5f.js
-2025-11-22 20:19:53 | DEBUG | [ШАГ 142] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/12c4985ef155b547.js
-2025-11-22 20:19:53 | DEBUG | [ШАГ 143] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5e465f6f325e7224.js
-2025-11-22 20:19:54 | DEBUG | [ШАГ 144] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/a8e1a3e3cd788872.js
-2025-11-22 20:19:54 | DEBUG | [ШАГ 145] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/ab68b917b3133774.js
-2025-11-22 20:19:58 | DEBUG | [ШАГ 146] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/ed99f275cc1739b3.js
-2025-11-22 20:19:58 | DEBUG | [ШАГ 147] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/e42021a8d8a608b6.js
-2025-11-22 20:19:59 | DEBUG | [ШАГ 148] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/48b947796c851a90.js
-2025-11-22 20:19:59 | DEBUG | [ШАГ 149] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/c096637ec9cb5d5d.js
-2025-11-22 20:20:00 | DEBUG | [ШАГ 150] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/29bf70feb90b2695.js
-2025-11-22 20:20:00 | DEBUG | [ШАГ 151] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/eb788547c3844573.js
-2025-11-22 20:20:02 | DEBUG | [ШАГ 152] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/c5b50c2783d39ff9.js
-2025-11-22 20:20:02 | DEBUG | [ШАГ 153] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/turbopack-b7061ba27d07b607.js
-2025-11-22 20:20:03 | DEBUG | [ШАГ 154] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/ef4fe26c5dd22565.js
-2025-11-22 20:20:03 | DEBUG | [ШАГ 155] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/30a9cbe42cf95f4e.js
-2025-11-22 20:20:03 | DEBUG | [ШАГ 156] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/f83d76cd4e62106d.js
-2025-11-22 20:20:04 | DEBUG | [ШАГ 157] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/25103e6c2e2787e6.js
-2025-11-22 20:20:04 | DEBUG | [ШАГ 158] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/0ec62e1035050d43.js
-2025-11-22 20:20:04 | DEBUG | [ШАГ 159] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d4b6bd4988b5947c.js
-2025-11-22 20:20:08 | DEBUG | [ШАГ 160] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5e68d6687c468e3e.js
-2025-11-22 20:20:08 | DEBUG | [ШАГ 161] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/87d9aa976a7be6ac.js
-2025-11-22 20:20:09 | DEBUG | [ШАГ 162] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2c5562f9fa86e803.js
-2025-11-22 20:20:09 | DEBUG | [ШАГ 163] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2c1d4aca8de05551.js
-2025-11-22 20:20:10 | DEBUG | [ШАГ 164] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/701c7e13def470d3.js
-2025-11-22 20:20:10 | DEBUG | [ШАГ 165] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/turbopack-1144c0f1dcf9b159.js
-2025-11-22 20:20:11 | DEBUG | [ШАГ 166] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/3569e863f708bdee.js
-2025-11-22 20:20:11 | DEBUG | [ШАГ 167] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_clientMiddlewareManifest.json
-2025-11-22 20:20:11 | DEBUG | [ШАГ 168] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_ssgManifest.js
-2025-11-22 20:20:11 | DEBUG | [ШАГ 169] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_clientMiddlewareManifest.json
-2025-11-22 20:20:11 | DEBUG | [ШАГ 170] 📤 REQUEST: POST https://playerok.com/rest-api/feature-flags
-2025-11-22 20:20:11 | DEBUG | [ШАГ 171] 📤 REQUEST: POST https://playerok.com/rest-api/feature-flags
-2025-11-22 20:20:11 | DEBUG | [ШАГ 172] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/3569e863f708bdee.js
-2025-11-22 20:20:11 | DEBUG | [ШАГ 173] 📤 REQUEST: GET https://www.googletagmanager.com/gtag/js?id=G-JVXCH40TY4
-2025-11-22 20:20:11 | DEBUG | [ШАГ 174] 📤 REQUEST: GET https://vk.com/js/api/openapi.js?169
-2025-11-22 20:20:11 | DEBUG | [ШАГ 175] 📤 REQUEST: GET https://www.googletagmanager.com/gtm.js?id=GTM-PLBQR4J&gtm_auth=&gtm_preview=&gtm_cookies_win=x
-2025-11-22 20:20:11 | DEBUG | [ШАГ 176] 📤 REQUEST: GET https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2
-2025-11-22 20:20:11 | DEBUG | [ШАГ 177] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_buildManifest.js
-2025-11-22 20:20:11 | DEBUG | [ШАГ 178] 📤 REQUEST: GET https://playerok.com/cdn-cgi/challenge-platform/scripts/jsd/main.js
-2025-11-22 20:20:11 | DEBUG | [ШАГ 179] 📤 REQUEST: POST https://playerok.com/graphql
-2025-11-22 20:20:11 | DEBUG | [ШАГ 180] 📥 RESPONSE: ✅ 201 | https://playerok.com/rest-api/feature-flags
-2025-11-22 20:20:11 | DEBUG | [ШАГ 181] 📥 RESPONSE: ✅ 201 | https://playerok.com/rest-api/feature-flags
-2025-11-22 20:20:11 | DEBUG | [ШАГ 182] 📥 RESPONSE: ✅ 200 | https://playerok.com/graphql
-2025-11-22 20:20:11 | DEBUG | [ШАГ 183] 📥 RESPONSE: ❌ 302 | https://playerok.com/cdn-cgi/challenge-platform/scripts/jsd/main.js
-2025-11-22 20:20:11 | DEBUG | [ШАГ 184] 📤 REQUEST: GET https://playerok.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/13c98df4ef2d/main.js?
-2025-11-22 20:20:11 | DEBUG | [ШАГ 185] 📤 REQUEST: GET https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2
-2025-11-22 20:20:11 | DEBUG | [ШАГ 186] 📤 REQUEST: GET https://assets.playerok.com/web-app/images/Icons/VK.svg
-2025-11-22 20:20:11 | DEBUG | [ШАГ 187] 📤 REQUEST: GET https://assets.playerok.com/web-app/images/Icons/Google.svg
-2025-11-22 20:20:11 | DEBUG | [ШАГ 188] 📥 RESPONSE: ❌ 302 | https://vk.com/js/api/openapi.js?169
-2025-11-22 20:20:11 | DEBUG | [ШАГ 189] 📤 REQUEST: GET https://vk.com/dist/public/api/openapi.6ed04a4cc80655f4384429e1d969f6ff.js?169
-2025-11-22 20:20:12 | DEBUG | [ШАГ 190] 📥 RESPONSE: ✅ 200 | https://playerok.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/13c98df4ef2d/main.js?
-2025-11-22 20:20:12 | DEBUG | [ШАГ 191] 📤 REQUEST: POST https://playerok.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/13c98df4ef2d/0.5157724869417853:1763820777:RVB9c3G_UGTMAQUN3r5rFXeiEClQ481nVJZlCawVmGk/9a2968183d929d97
-2025-11-22 20:20:12 | DEBUG | [ШАГ 192] 📥 RESPONSE: ✅ 200 | https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2
-2025-11-22 20:20:12 | DEBUG | [ШАГ 193] 📥 RESPONSE: ✅ 200 | https://assets.playerok.com/web-app/images/Icons/Google.svg
-2025-11-22 20:20:12 | DEBUG | [ШАГ 194] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/8b6466f601eac995.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 195] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4641c30656ac8918.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 196] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d062fefdd937c478.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 197] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bcf4bc109fe5faa7.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 198] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e9e8d9ff1f1e757.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 199] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6897037dac6fae58.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 200] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/06b3400b789e8d3b.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 201] 📤 REQUEST: GET https://playerok.com/graphql?operationName=publicTestimonials&variables=%7B%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%224483d6e7fcc55888796d93564d579da24a8f9706f7e88af7618b656e0c4a59b6%22%7D%7D
-2025-11-22 20:20:12 | DEBUG | [ШАГ 202] 📥 RESPONSE: ✅ 200 | https://vk.com/dist/public/api/openapi.6ed04a4cc80655f4384429e1d969f6ff.js?169
-2025-11-22 20:20:12 | DEBUG | [ШАГ 203] 📤 REQUEST: GET https://vk.com/rtrg?p=VK-RTRG-1485863-7UY7K&metatag_url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&metatag_title=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok
-2025-11-22 20:20:12 | DEBUG | [ШАГ 204] 📥 RESPONSE: ✅ 200 | https://playerok.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/13c98df4ef2d/0.5157724869417853:1763820777:RVB9c3G_UGTMAQUN3r5rFXeiEClQ481nVJZlCawVmGk/9a2968183d929d97
-2025-11-22 20:20:12 | DEBUG | [ШАГ 205] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d062fefdd937c478.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 206] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4641c30656ac8918.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 207] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d062fefdd937c478.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 208] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/8b6466f601eac995.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 209] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d062fefdd937c478.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 210] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/75fa3faed7a35a67.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 211] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/fbb439afd365c7a5.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 212] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/cd167e893d547cf2.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 213] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/eaf873c299220554.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 214] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/53ccbc85df847137.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 215] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a67cc95dfd4d4c57.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 216] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/11120ec0e1c071b3.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 217] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/513b2a688dd2d9a8.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 218] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/49f6fbab1e70e7fc.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 219] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/b8be4352d5cb0e3a.css
-2025-11-22 20:20:12 | DEBUG | [ШАГ 220] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/e76dd2e223444ec1.css
-2025-11-22 20:20:12 | DEBUG | [ШАГ 221] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-b9b6a6e00c225a85.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 222] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4641c30656ac8918.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 223] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/8b6466f601eac995.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 224] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4641c30656ac8918.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 225] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/8b6466f601eac995.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 226] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2df0d93ab56eaa80.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 227] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2592d63c599b9cde.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 228] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/7e34918376d3ca49.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 229] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/b2d62f29e25e9934.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 230] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/8d334d6400fc13bc.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 231] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/915c2c86066bf8c2.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 232] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f4ddf707939c43ca.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 233] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/57c23fbb93bf3610.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 234] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ddee2ad779852e13.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 235] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d9286f46460795bf.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 236] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/b22e88753498684f.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 237] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4a2a593ffedf79f8.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 238] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1cf1144d49611114.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 239] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/007439077464d03a.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 240] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2f72363184d1c0d8.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 241] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/cb212b0900c84389.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 242] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d4486ca058ebcdc5.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 243] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/71b391dab3faaa59.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 244] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/e82734e11bcc45a5.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 245] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/7a7c22d5d4139510.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 246] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a840ed328e1bf239.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 247] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/aa75cec7241649a6.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 248] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1aed1438161bfc3f.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 249] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/74dc6bf4dae177c7.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 250] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/3462f0eecc4cf204.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 251] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-9e9769d78eaabb44.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 252] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/55b87f03099b084e.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 253] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/270315e4b9ccd7cf.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 254] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9b10f8f4ec42994b.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 255] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/cbfd2f23926209ef.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 256] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1273c1f95bd77229.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 257] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1c75ce541d58f828.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 258] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5ded08890103a008.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 259] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1ae8d6493c262726.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 260] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/de023b7bd70f9241.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 261] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5878ab3fe3a8d1cd.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 262] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/99cc9b209755faf2.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 263] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/81fda2cd590451d0.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 264] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/16aa2df3bbecb51b.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 265] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-e1a6009bc7c23795.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 266] 📥 RESPONSE: ✅ 200 | https://vk.com/rtrg?p=VK-RTRG-1485863-7UY7K&metatag_url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&metatag_title=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok
-2025-11-22 20:20:12 | DEBUG | [ШАГ 267] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/bcf4bc109fe5faa7.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 268] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/6897037dac6fae58.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 269] 📥 RESPONSE: ✅ 200 | https://playerok.com/graphql?operationName=publicTestimonials&variables=%7B%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%224483d6e7fcc55888796d93564d579da24a8f9706f7e88af7618b656e0c4a59b6%22%7D%7D
-2025-11-22 20:20:12 | DEBUG | [ШАГ 270] 📥 RESPONSE: ✅ 200 | https://assets.playerok.com/web-app/images/Icons/VK.svg
-2025-11-22 20:20:12 | DEBUG | [ШАГ 271] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/06b3400b789e8d3b.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 272] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5e9e8d9ff1f1e757.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 273] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4e727dda1479630c.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 274] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bcf4bc109fe5faa7.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 275] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6897037dac6fae58.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 276] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/06b3400b789e8d3b.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 277] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/bcf4bc109fe5faa7.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 278] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5eac1bc71c67b8d5.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 279] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c7d2ee13c4db2b34.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 280] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/141f2b894e66b6ed.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 281] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bfc8cda596078d4d.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 282] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ed266daae74de923.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 283] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/35bc900d225f3691.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 284] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1285a7ac5469d196.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 285] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/30080dc07927d3d2.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 286] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ae80c04861e1d142.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 287] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/b2383ef84c6bf6a0.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 288] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a9f7814307f1e35e.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 289] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/54715b547e09fb57.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 290] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/cc336b583d4a2457.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 291] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a342bffb6af2061b.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 292] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a04c9196134fa972.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 293] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/113dfa7c5b2b88a9.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 294] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/96cb15eaa190bb07.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 295] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c5bed43163681a45.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 296] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f2af8497a77deb9b.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 297] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/62601296255e007a.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 298] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-e1d494ee2daa10ed.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 299] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/6897037dac6fae58.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 300] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/06b3400b789e8d3b.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 301] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6e71c8be5433a114.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 302] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/0e10ad19e4f0602f.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 303] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a315604a75e73f41.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 304] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/8357c8f67370c26c.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 305] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/323793f8a39236ec.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 306] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/43d83e28f54c15d5.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 307] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f55a9cc83c40b396.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 308] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/3084260224813472.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 309] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-9d4d04f002e9b406.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 310] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4ff498c4034edf7c.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 311] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-198d55baa9b9cbf2.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 312] 📥 RESPONSE: ✅ 200 | https://www.googletagmanager.com/gtag/js?id=G-JVXCH40TY4
-2025-11-22 20:20:12 | DEBUG | [ШАГ 313] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/b8be4352d5cb0e3a.css
-2025-11-22 20:20:12 | DEBUG | [ШАГ 314] 📤 REQUEST: POST https://www.google-analytics.com/g/collect?v=2&tid=G-JVXCH40TY4&gtm=45je5bi1h1v886483595za200zd886483595&_p=1763824811262&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=987667649.1763824813&ul=ru-ru&sr=1920x1080&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_prs=gs&_s=1&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&sid=1763824812&sct=1&seg=0&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dr=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&en=page_view&_fv=2&_nsi=1&_ss=1&_ee=1&tfd=30070
-2025-11-22 20:20:12 | DEBUG | [ШАГ 315] 📥 RESPONSE: ✅ 200 | https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2
-2025-11-22 20:20:12 | DEBUG | [ШАГ 316] 📥 RESPONSE: ✅ 200 | https://www.googletagmanager.com/gtm.js?id=GTM-PLBQR4J&gtm_auth=&gtm_preview=&gtm_cookies_win=x
-2025-11-22 20:20:12 | DEBUG | [ШАГ 317] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/e76dd2e223444ec1.css
-2025-11-22 20:20:12 | DEBUG | [ШАГ 318] 📤 REQUEST: GET https://www.googletagmanager.com/gtag/js?id=AW-16816174378&cx=c&gtm=4e5bi1h1
-2025-11-22 20:20:12 | DEBUG | [ШАГ 319] 📤 REQUEST: GET https://top-fwz1.mail.ru/js/code.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 320] 📤 REQUEST: GET https://mc.yandex.ru/metrika/tag.js
-2025-11-22 20:20:12 | DEBUG | [ШАГ 321] 📤 REQUEST: GET https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=D3OFSBRC77UED4260FFG&lib=ttq
-2025-11-22 20:20:13 | DEBUG | [ШАГ 322] 📤 REQUEST: GET https://ad.adriver.ru/cgi-bin/rle.cgi?sid=231450&bt=62&gid1=GA1.1.987667649.1763824813&loc=https%253A%252F%252Fplayerok.com%252Fprofile%252Fauth&rnd=767626&tail256=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth
-2025-11-22 20:20:13 | DEBUG | [ШАГ 323] 📥 RESPONSE: ✅ 204 | https://www.google-analytics.com/g/collect?v=2&tid=G-JVXCH40TY4&gtm=45je5bi1h1v886483595za200zd886483595&_p=1763824811262&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=987667649.1763824813&ul=ru-ru&sr=1920x1080&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_prs=gs&_s=1&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&sid=1763824812&sct=1&seg=0&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dr=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&en=page_view&_fv=2&_nsi=1&_ss=1&_ee=1&tfd=30070
-2025-11-22 20:20:13 | DEBUG | [ШАГ 324] 📥 RESPONSE: ✅ 200 | https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=D3OFSBRC77UED4260FFG&lib=ttq
-2025-11-22 20:20:13 | DEBUG | [ШАГ 325] 📤 REQUEST: GET https://analytics.tiktok.com/i18n/pixel/static/main.MWYyNDJlNWM5MQ.js
-2025-11-22 20:20:13 | DEBUG | [ШАГ 326] 📥 RESPONSE: ✅ 200 | https://top-fwz1.mail.ru/js/code.js
-2025-11-22 20:20:13 | DEBUG | [ШАГ 327] 📤 REQUEST: GET https://privacy-cs.mail.ru/static/sync-loader.js
-2025-11-22 20:20:13 | DEBUG | [ШАГ 328] 📤 REQUEST: GET https://top-fwz1.mail.ru/js/dyn-goal-config.js?ids=3580518
-2025-11-22 20:20:13 | DEBUG | [ШАГ 329] 📤 REQUEST: GET https://top-fwz1.mail.ru/counter?_=0.4388611453311224;id=3580518;u=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;r=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;title=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok;s=1920*1080;vp=1905*1080;touch=0;hds=1;sid=d8534143589dc3da;ver=60.6.0;tz=-180%2FEurope%2FMoscow;st=1763824783108;ct=31033/31053/31053//30177;rt=30178/838/0/0/0/30178/0/0/0/0/0/0/0/31016;gl=u;ni=2.1//4g/250/0/;lvid=1763824813841%3A1763824813850%3A1%3A4a349a7564560ae875e4997b7d31167d;opts=dl%2Cjst-gtag-vk;visible=true;js=13
-2025-11-22 20:20:13 | DEBUG | [ШАГ 330] 📥 RESPONSE: ✅ 200 | https://www.googletagmanager.com/gtag/js?id=AW-16816174378&cx=c&gtm=4e5bi1h1
-2025-11-22 20:20:14 | DEBUG | [ШАГ 331] 📤 REQUEST: POST https://www.google.com/ccm/collect?frm=0&tid=AW-16816174378&en=page_view&dr=playerok.com&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&scrsrc=www.googletagmanager.com&rnd=690377456.1763824814&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&auid=2025038859.1763824814&navt=r&npa=0&gtm=45be5bi1h1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&tft=1763824814047&tfd=31258&apve=1&apvf=f
-2025-11-22 20:20:14 | DEBUG | [ШАГ 332] 📤 REQUEST: GET https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16816174378/?random=1763824814033&cv=11&fst=1763824814033&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1h1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2025038859.1763824814&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=4
-2025-11-22 20:20:14 | DEBUG | [ШАГ 333] 📤 REQUEST: GET https://www.googletagmanager.com/static/service_worker/5ba0/sw_iframe.html?origin=https%3A%2F%2Fplayerok.com
-2025-11-22 20:20:14 | DEBUG | [ШАГ 334] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/metrika/tag.js
-2025-11-22 20:20:14 | DEBUG | [ШАГ 335] 📤 REQUEST: GET https://mc.yandex.ru/metrika/advert.gif
-2025-11-22 20:20:14 | DEBUG | [ШАГ 336] 📤 REQUEST: GET https://mc.yandex.ru/watch/88068061?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&nohit=1&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&browser-info=pv%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182014%3Aet%3A1763824814%3Ac%3A1%3Arn%3A302481321%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Arqnl%3A1%3Ast%3A1763824814%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)clc(0-0-0)aw(1)rcm(0)cdl(na)eco(92865284)ti(1)
-2025-11-22 20:20:14 | DEBUG | [ШАГ 337] 📥 RESPONSE: ✅ 200 | https://privacy-cs.mail.ru/static/sync-loader.js
-2025-11-22 20:20:14 | DEBUG | [ШАГ 338] 📤 REQUEST: POST https://privacy-cs.mail.ru/fp/?id=2mXO9OKUbvPzIn30_YxsF
-2025-11-22 20:20:14 | DEBUG | [ШАГ 339] 📥 RESPONSE: ❌ 302 | https://mc.yandex.ru/watch/88068061?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&nohit=1&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&browser-info=pv%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182014%3Aet%3A1763824814%3Ac%3A1%3Arn%3A302481321%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Arqnl%3A1%3Ast%3A1763824814%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)clc(0-0-0)aw(1)rcm(0)cdl(na)eco(92865284)ti(1)
-2025-11-22 20:20:14 | DEBUG | [ШАГ 340] 📤 REQUEST: GET https://mc.yandex.ru/watch/88068061/1?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&nohit=1&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&browser-info=pv%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182014%3Aet%3A1763824814%3Ac%3A1%3Arn%3A302481321%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Arqnl%3A1%3Ast%3A1763824814%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr%2814%29clc%280-0-0%29aw%281%29rcm%280%29cdl%28na%29eco%2892865284%29ti%281%29&redirnss=1
-2025-11-22 20:20:14 | DEBUG | [ШАГ 341] 📥 RESPONSE: ✅ 200 | https://www.google.com/ccm/collect?frm=0&tid=AW-16816174378&en=page_view&dr=playerok.com&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&scrsrc=www.googletagmanager.com&rnd=690377456.1763824814&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&auid=2025038859.1763824814&navt=r&npa=0&gtm=45be5bi1h1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&tft=1763824814047&tfd=31258&apve=1&apvf=f
-2025-11-22 20:20:14 | DEBUG | [ШАГ 342] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/watch/88068061/1?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&nohit=1&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&browser-info=pv%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182014%3Aet%3A1763824814%3Ac%3A1%3Arn%3A302481321%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Arqnl%3A1%3Ast%3A1763824814%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr%2814%29clc%280-0-0%29aw%281%29rcm%280%29cdl%28na%29eco%2892865284%29ti%281%29&redirnss=1
-2025-11-22 20:20:14 | DEBUG | [ШАГ 343] 📥 RESPONSE: ✅ 200 | https://www.googletagmanager.com/static/service_worker/5ba0/sw_iframe.html?origin=https%3A%2F%2Fplayerok.com
-2025-11-22 20:20:15 | DEBUG | [ШАГ 344] 📥 RESPONSE: ❌ 302 | https://ad.adriver.ru/cgi-bin/rle.cgi?sid=231450&bt=62&gid1=GA1.1.987667649.1763824813&loc=https%253A%252F%252Fplayerok.com%252Fprofile%252Fauth&rnd=767626&tail256=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth
-2025-11-22 20:20:15 | DEBUG | [ШАГ 345] 📤 REQUEST: GET https://ad.adriver.ru/cgi-bin/rle.cgi?sid=231450&bt=62&gid1=GA1.1.987667649.1763824813&loc=https%253A%252F%252Fplayerok.com%252Fprofile%252Fauth&rnd=767626&tail256=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&tuid=-6091384087
-2025-11-22 20:20:15 | DEBUG | [ШАГ 346] 📥 RESPONSE: ✅ 200 | https://top-fwz1.mail.ru/counter?_=0.4388611453311224;id=3580518;u=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;r=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;title=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok;s=1920*1080;vp=1905*1080;touch=0;hds=1;sid=d8534143589dc3da;ver=60.6.0;tz=-180%2FEurope%2FMoscow;st=1763824783108;ct=31033/31053/31053//30177;rt=30178/838/0/0/0/30178/0/0/0/0/0/0/0/31016;gl=u;ni=2.1//4g/250/0/;lvid=1763824813841%3A1763824813850%3A1%3A4a349a7564560ae875e4997b7d31167d;opts=dl%2Cjst-gtag-vk;visible=true;js=13
-2025-11-22 20:20:15 | DEBUG | [ШАГ 347] 📥 RESPONSE: ✅ 200 | https://top-fwz1.mail.ru/js/dyn-goal-config.js?ids=3580518
-2025-11-22 20:20:15 | DEBUG | [ШАГ 348] 📥 RESPONSE: ✅ 200 | https://privacy-cs.mail.ru/fp/?id=2mXO9OKUbvPzIn30_YxsF
-2025-11-22 20:20:15 | DEBUG | [ШАГ 349] 📤 REQUEST: GET https://mc.yandex.ru/watch/88068061?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&site-info=%7B%22title%22%3A%22%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BF%D0%BB%D0%B5%D0%B9%D1%81%20%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D1%85%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BE%D0%B2%20%D0%B8%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20-%20Playerok%22%7D&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&hittoken=1763824814_806a27f37becd7e83886d7262cb4c4981e2bedbac0d0397a7ac24caf7a7a18fa&browser-info=pv%3A1%3Aar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182014%3Aet%3A1763824815%3Ac%3A1%3Arn%3A1070264590%3Arqn%3A1%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Afp%3A29292%3Awv%3A2%3Ads%3A0%2C0%2C167%2C6%2C4%2C0%2C%2C109%2C2%2C%2C%2C%2C28530%3Aco%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Arqnl%3A1%3Ast%3A1763824815%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)mc(h-1)clc(0-0-0)rqnt(1)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)ti(1)
-2025-11-22 20:20:15 | DEBUG | [ШАГ 350] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/watch/88068061?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&site-info=%7B%22title%22%3A%22%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BF%D0%BB%D0%B5%D0%B9%D1%81%20%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D1%85%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BE%D0%B2%20%D0%B8%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20-%20Playerok%22%7D&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&hittoken=1763824814_806a27f37becd7e83886d7262cb4c4981e2bedbac0d0397a7ac24caf7a7a18fa&browser-info=pv%3A1%3Aar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182014%3Aet%3A1763824815%3Ac%3A1%3Arn%3A1070264590%3Arqn%3A1%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Afp%3A29292%3Awv%3A2%3Ads%3A0%2C0%2C167%2C6%2C4%2C0%2C%2C109%2C2%2C%2C%2C%2C28530%3Aco%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Arqnl%3A1%3Ast%3A1763824815%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)mc(h-1)clc(0-0-0)rqnt(1)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)ti(1)
-2025-11-22 20:20:15 | DEBUG | [ШАГ 351] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/75fa3faed7a35a67.js
-2025-11-22 20:20:15 | DEBUG | [ШАГ 352] 📥 RESPONSE: ✅ 200 | https://ad.adriver.ru/cgi-bin/rle.cgi?sid=231450&bt=62&gid1=GA1.1.987667649.1763824813&loc=https%253A%252F%252Fplayerok.com%252Fprofile%252Fauth&rnd=767626&tail256=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&tuid=-6091384087
-2025-11-22 20:20:15 | DEBUG | [ШАГ 353] 📤 REQUEST: GET https://mc.yandex.ru/clmap/88068061?page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&pointer-click=rn%3A933804328%3Ax%3A27403%3Ay%3A25906%3At%3A12%3Ap%3AAAFA1%C2%84AA2AAA%3AX%3A405%3AY%3A407&browser-info=u%3A1763824814549596838%3Av%3A2272%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Arqnl%3A1%3Ast%3A1763824816&t=gdpr(14)ti(1)
-2025-11-22 20:20:15 | DEBUG | [ШАГ 354] 📤 REQUEST: POST https://privacy-cs.mail.ru/fp/?id=2mXO9OKUbvPzIn30_YxsF
-2025-11-22 20:20:15 | DEBUG | [ШАГ 355] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/clmap/88068061?page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&pointer-click=rn%3A933804328%3Ax%3A27403%3Ay%3A25906%3At%3A12%3Ap%3AAAFA1%C2%84AA2AAA%3AX%3A405%3AY%3A407&browser-info=u%3A1763824814549596838%3Av%3A2272%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Arqnl%3A1%3Ast%3A1763824816&t=gdpr(14)ti(1)
-2025-11-22 20:20:15 | DEBUG | [ШАГ 356] 📥 RESPONSE: ✅ 200 | https://privacy-cs.mail.ru/fp/?id=2mXO9OKUbvPzIn30_YxsF
-2025-11-22 20:20:15 | DEBUG | [ШАГ 357] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/fbb439afd365c7a5.js
-2025-11-22 20:20:16 | DEBUG | [ШАГ 358] 📥 RESPONSE: ✅ 200 | https://analytics.tiktok.com/i18n/pixel/static/main.MWYyNDJlNWM5MQ.js
-2025-11-22 20:20:16 | DEBUG | [ШАГ 359] 📤 REQUEST: GET https://analytics.tiktok.com/i18n/pixel/static/identify_c4432507.js
-2025-11-22 20:20:16 | DEBUG | [ШАГ 360] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/cd167e893d547cf2.js
-2025-11-22 20:20:17 | DEBUG | [ШАГ 361] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/eaf873c299220554.js
-2025-11-22 20:20:17 | DEBUG | [ШАГ 362] 📤 REQUEST: POST https://www.google-analytics.com/g/collect?v=2&tid=G-JVXCH40TY4&gtm=45je5bi1h1v886483595za200zd886483595&_p=1763824811262&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=987667649.1763824813&ul=ru-ru&sr=1920x1080&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AEAAAAQ&_s=2&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&sid=1763824812&sct=1&seg=0&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dr=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&en=scroll&epn.percent_scrolled=90&_et=43&tfd=35117
-2025-11-22 20:20:18 | DEBUG | [ШАГ 363] 📥 RESPONSE: ✅ 204 | https://www.google-analytics.com/g/collect?v=2&tid=G-JVXCH40TY4&gtm=45je5bi1h1v886483595za200zd886483595&_p=1763824811262&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=987667649.1763824813&ul=ru-ru&sr=1920x1080&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AEAAAAQ&_s=2&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&sid=1763824812&sct=1&seg=0&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dr=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&en=scroll&epn.percent_scrolled=90&_et=43&tfd=35117
-2025-11-22 20:20:19 | DEBUG | [ШАГ 364] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/53ccbc85df847137.js
-2025-11-22 20:20:20 | DEBUG | [ШАГ 365] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/a67cc95dfd4d4c57.js
-2025-11-22 20:20:20 | DEBUG | [ШАГ 366] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/11120ec0e1c071b3.js
-2025-11-22 20:20:21 | DEBUG | [ШАГ 367] ⚪ КОНСОЛЬ БРАУЗЕРА: Download the Apollo DevTools for a better development experience: %s https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm
-2025-11-22 20:20:21 | DEBUG | [ШАГ 368] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/513b2a688dd2d9a8.js
-2025-11-22 20:20:22 | DEBUG | [ШАГ 369] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/turbopack-b9b6a6e00c225a85.js
-2025-11-22 20:20:22 | DEBUG | [ШАГ 370] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/49f6fbab1e70e7fc.js
-2025-11-22 20:20:22 | ERROR | [ШАГ 371] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$phoneNumberInputValue → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:20:22 | ERROR | [ШАГ 372] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$confirmationPhoneNumber → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:20:22 | ERROR | [ШАГ 373] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$phoneNumber → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:20:22 | DEBUG | [ШАГ 374] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2df0d93ab56eaa80.js
-2025-11-22 20:20:23 | DEBUG | [ШАГ 375] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2592d63c599b9cde.js
-2025-11-22 20:20:23 | DEBUG | [ШАГ 376] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/7e34918376d3ca49.js
-2025-11-22 20:20:23 | DEBUG | [ШАГ 377] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/b2d62f29e25e9934.js
-2025-11-22 20:20:23 | DEBUG | [ШАГ 378] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/8d334d6400fc13bc.js
-2025-11-22 20:20:23 | DEBUG | [ШАГ 379] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/915c2c86066bf8c2.js
-2025-11-22 20:20:24 | DEBUG | [ШАГ 380] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/f4ddf707939c43ca.js
-2025-11-22 20:20:24 | DEBUG | [ШАГ 381] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/57c23fbb93bf3610.js
-2025-11-22 20:20:24 | DEBUG | [ШАГ 382] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/ddee2ad779852e13.js
-2025-11-22 20:20:25 | DEBUG | [ШАГ 383] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d9286f46460795bf.js
-2025-11-22 20:20:26 | DEBUG | [ШАГ 384] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/b22e88753498684f.js
-2025-11-22 20:20:26 | DEBUG | [ШАГ 385] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4a2a593ffedf79f8.js
-2025-11-22 20:20:26 | DEBUG | [ШАГ 386] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1cf1144d49611114.js
-2025-11-22 20:20:26 | DEBUG | [ШАГ 387] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/007439077464d03a.js
-2025-11-22 20:20:27 | DEBUG | [ШАГ 388] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2f72363184d1c0d8.js
-2025-11-22 20:20:29 | DEBUG | [ШАГ 389] 📥 RESPONSE: ✅ 200 | https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16816174378/?random=1763824814033&cv=11&fst=1763824814033&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1h1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2025038859.1763824814&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=4
-2025-11-22 20:20:29 | DEBUG | [ШАГ 390] 📤 REQUEST: GET https://www.google.com/pagead/1p-user-list/16816174378/?random=1763824814033&cv=11&fst=1763823600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1h1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2025038859.1763824814&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=3&is_vtc=1&cid=CAQSfwDCSxrRCBAUr6AcE2qY7AKTbSP4TcfGzwmU1xRZq0s3eYLxHrlVA4M6LWVe0_cPsX-a3-QTCOk1LYlbHxWM9O1HQcX5IbmzyplMVfQv9BHkffdsLu8MKYX_6tfYu1KHiLHSgv25MFB9ZfuFZNhN22k0pM_dZLd2nhx-zPdmIeg&random=322325849&rmt_tld=0&ipr=y
-2025-11-22 20:20:29 | DEBUG | [ШАГ 391] 📤 REQUEST: GET https://www.google.com.tj/pagead/1p-user-list/16816174378/?random=1763824814033&cv=11&fst=1763823600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1h1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2025038859.1763824814&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=3&is_vtc=1&cid=CAQSfwDCSxrRCBAUr6AcE2qY7AKTbSP4TcfGzwmU1xRZq0s3eYLxHrlVA4M6LWVe0_cPsX-a3-QTCOk1LYlbHxWM9O1HQcX5IbmzyplMVfQv9BHkffdsLu8MKYX_6tfYu1KHiLHSgv25MFB9ZfuFZNhN22k0pM_dZLd2nhx-zPdmIeg&random=322325849&rmt_tld=1&ipr=y
-2025-11-22 20:20:29 | DEBUG | [ШАГ 392] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/metrika/advert.gif
-2025-11-22 20:20:30 | DEBUG | [ШАГ 393] 📤 REQUEST: POST https://www.google.com/pagead/form-data/16816174378?gtm=45be5bi1h1v9207827460za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&npa=0&frm=0&pscdl=noapi&auid=2025038859.1763824814&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0
-2025-11-22 20:20:30 | DEBUG | [ШАГ 394] 📤 REQUEST: GET https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16816174378/?random=1763824830457&cv=11&fst=1763824830457&bg=ffffff&guid=ON&async=1&en=form_start&gtm=45be5bi1h1v9207827460za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115583767~115938466~115938468~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2025038859.1763824814&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dform_start&rfmt=3&fmt=4
-2025-11-22 20:20:30 | DEBUG | [ШАГ 395] 📤 REQUEST: POST https://mc.yandex.ru/watch/88068061/1?page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&hittoken=1763824814_806a27f37becd7e83886d7262cb4c4981e2bedbac0d0397a7ac24caf7a7a18fa&browser-info=pa%3A1%3Aar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182030%3Aet%3A1763824830%3Ac%3A1%3Arn%3A453518660%3Arqn%3A2%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Aeu%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Aadb%3A1%3Arqnl%3A1%3Ast%3A1763824830&t=gdpr(14)mc(h-1)clc(1-405-407)rqnt(2)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)oms(0)prs(1)w2s(6)ti(0)&force-urlencoded=1&site-info=%7B%22__ym%22%3A%7B%22fi%22%3A%22a(1)b(PAAAFA1%C2%84AA2AAA)c(Ecxw89V%2F%2F68fqeRE9IlyqBaV0L%2BqfNBA2L80GMD7lYw%3D)%22%7D%7D
-2025-11-22 20:20:30 | DEBUG | [ШАГ 396] 📤 REQUEST: POST https://mc.yandex.ru/watch/88068061?page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&hittoken=1763824814_806a27f37becd7e83886d7262cb4c4981e2bedbac0d0397a7ac24caf7a7a18fa&browser-info=nb%3A1%3Acl%3A920%3Aar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182030%3Aet%3A1763824831%3Ac%3A1%3Arn%3A200919592%3Arqn%3A3%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Aeu%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Aadb%3A1%3App%3A3629563401%3Arqnl%3A1%3Ast%3A1763824831&t=gdpr(14)mc(h-1-p-1)clc(1-405-407)rqnt(3)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)oms(0)prs(1)w2s(6)fid(310)ti(0)&force-urlencoded=1
-2025-11-22 20:20:30 | DEBUG | [ШАГ 397] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/cb212b0900c84389.js
-2025-11-22 20:20:30 | DEBUG | [ШАГ 398] 📤 REQUEST: GET https://mc.yandex.ru/clmap/88068061?page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&pointer-click=rn%3A37939141%3Ax%3A34771%3Ay%3A40402%3At%3A163%3Ap%3A%3FFA1%C2%84AA2AAA%3AX%3A462%3AY%3A509&browser-info=u%3A1763824814549596838%3Av%3A2272%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Arqnl%3A1%3Ast%3A1763824831&t=gdpr(14)ti(1)
-2025-11-22 20:20:30 | DEBUG | [ШАГ 399] 📤 REQUEST: GET https://top-fwz1.mail.ru/tracker?_=0.1538342848336619;id=3580518;u=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;r=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;title=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok;s=1920*1080;vp=1905*1080;touch=0;hds=1;sid=d8534143589dc3da;ver=60.6.0;tz=-180%2FEurope%2FMoscow;st=1763824783108;ct=31033/31053/31053/31064/30177;rt=30178/838/0/0/0/30178/0/0/0/0/0/0/0/31016;gl=u;ni=1.4//3g/300/0/;detect=0;lvid=1763824813841%3A1763824830705%3A2%3A4a349a7564560ae875e4997b7d31167d;opts=dl%2Cjst-gtag-ym-vk;fpid=2mXO9OKUbvPzIn30_YxsF;visible=true;js=13;e=CE%3A%2F_submit%3Bform%3Bhttps%3A%2F%2Fplayerok.com%2Fprofile%2Fauth%23
-2025-11-22 20:20:30 | DEBUG | [ШАГ 400] 📤 REQUEST: POST https://mc.yandex.ru/watch/88068061/1?page-url=form%3A%2F%2Fplayerok.com%2F%3Fp%3DFA1%25C2%2584AA2AAA&page-ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&hittoken=1763824814_806a27f37becd7e83886d7262cb4c4981e2bedbac0d0397a7ac24caf7a7a18fa&browser-info=ar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A2%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182030%3Aet%3A1763824831%3Ac%3A1%3Arn%3A1014859343%3Arqn%3A4%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Aeu%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Aadb%3A1%3App%3A3629563401%3Arqnl%3A1%3Ast%3A1763824831%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)mc(h-1-p-1)clc(2-433-458)rqnt(4)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)oms(0)prs(1)w2s(6)ti(0)&force-urlencoded=1&site-info=%7B%22__ym%22%3A%7B%22ite%22%3A1%7D%7D
-2025-11-22 20:20:30 | ERROR | [ШАГ 401] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
-2025-11-22 20:20:30 | ERROR | [ШАГ 402] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
-2025-11-22 20:20:30 | ERROR | [ШАГ 403] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
-2025-11-22 20:20:30 | ERROR | [ШАГ 404] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
-2025-11-22 20:20:30 | ERROR | [ШАГ 405] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
-2025-11-22 20:20:30 | ERROR | [ШАГ 406] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
-2025-11-22 20:20:30 | DEBUG | [ШАГ 407] 📤 REQUEST: POST https://mc.yandex.ru/watch/88068061/1?page-url=goal%3A%2F%2Fplayerok.com%2Funknown_event&page-ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&hittoken=1763824814_806a27f37becd7e83886d7262cb4c4981e2bedbac0d0397a7ac24caf7a7a18fa&browser-info=ar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A2%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182030%3Aet%3A1763824831%3Ac%3A1%3Arn%3A680722537%3Arqn%3A5%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Aeu%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Aadb%3A1%3App%3A3629563401%3Arqnl%3A1%3Ast%3A1763824831%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)mc(h-1-p-1)clc(2-433-458)rqnt(5)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)oms(0)prs(1)w2s(6)ti(0)&force-urlencoded=1&site-info=%7B%22%5C%22unknown_event%5C%22%22%3A%7B%22event_category%22%3A%22auth_and_registration%22%2C%22event_action%22%3A%22button_click%22%2C%22event_label%22%3A%22get_code%22%2C%22event_value%22%3A%22null%22%2C%22event_context%22%3A%22null%22%2C%22event_content%22%3A%22null%22%2C%22event_location%22%3A%22null%22%2C%22form_name%22%3A%22null%22%2C%22form_stage_name%22%3A%22first_step%22%2C%22product_id%22%3A%22null%22%2C%22product_slug%22%3A%22null%22%2C%22category_slug%22%3A%22null%22%2C%22page_type%22%3A%22null%22%2C%22page_referrer%22%3A%22undefined%22%2C%22user_id%22%3A%22-%22%2C%22timestamp%22%3A%221763824830737%22%7D%7D
-2025-11-22 20:20:30 | DEBUG | [ШАГ 408] 📤 REQUEST: POST https://mc.yandex.ru/watch/88068061/1?page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&hittoken=1763824814_806a27f37becd7e83886d7262cb4c4981e2bedbac0d0397a7ac24caf7a7a18fa&browser-info=pa%3A1%3Aar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1290777189506%3Ahid%3A687232902%3Az%3A180%3Ai%3A20251122182030%3Aet%3A1763824831%3Ac%3A1%3Arn%3A455622441%3Arqn%3A6%3Au%3A1763824814549596838%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Aeu%3A0%3Ans%3A1763824782789%3Agi%3AR0ExLjEuOTg3NjY3NjQ5LjE3NjM4MjQ4MTM%3D%3Aadb%3A1%3Arqnl%3A1%3Ast%3A1763824831&t=gdpr(14)mc(h-1-p-1-g-1)clc(2-433-458)rqnt(6)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)oms(0)prs(1)w2s(6)ti(0)&force-urlencoded=1&site-info=%7B%22__ym%22%3A%7B%22fi%22%3A%22a(1)b(PAAAFA1%C2%84AA2AAA)c(Ecxw89V%2F%2F68fqeRE9IlyqBaV0L%2BqfNBA2L80GMD7lYw%3D)e(1)%22%2C%22ite%22%3A1%7D%7D
-2025-11-22 20:20:30 | DEBUG | [ШАГ 409] 📤 REQUEST: POST https://playerok.com/graphql
-2025-11-22 20:20:31 | DEBUG | [ШАГ 410] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/clmap/88068061?page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&pointer-click=rn%3A37939141%3Ax%3A34771%3Ay%3A40402%3At%3A163%3Ap%3A%3FFA1%C2%84AA2AAA%3AX%3A462%3AY%3A509&browser-info=u%3A1763824814549596838%3Av%3A2272%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Arqnl%3A1%3Ast%3A1763824831&t=gdpr(14)ti(1)
-2025-11-22 20:20:31 | DEBUG | [ШАГ 411] 📥 RESPONSE: ❌ 403 | https://playerok.com/graphql
-2025-11-22 20:20:31 | ERROR | [ШАГ 412] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): Failed to load resource: the server responded with a status of 403 ()
-2025-11-22 20:20:31 | DEBUG | [ШАГ 413] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d4486ca058ebcdc5.js
-2025-11-22 20:20:32 | DEBUG | [ШАГ 414] 📥 RESPONSE: ✅ 200 | https://analytics.tiktok.com/i18n/pixel/static/identify_c4432507.js
-2025-11-22 20:20:32 | WARNING | [ШАГ 415] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
+2025-11-23 11:06:41 | INFO | Пользователь 7217885105 открыл список аккаунтов
+2025-11-23 11:07:08 | INFO | 🚀 Начало новой сессии: USER_ID=7217885105, SESSION=add_account
+2025-11-23 11:07:08 | INFO | [ШАГ 1] 🔧 Инициализация Playwright...
+2025-11-23 11:07:09 | INFO | [ШАГ 2] 🚀 Запуск системного Chrome процесс...
+2025-11-23 11:07:09 | INFO | [ШАГ 3] ⏳ Ждем запуска Chrome (4 сек)...
+2025-11-23 11:07:13 | INFO | [ШАГ 4] 🔌 Подключение к localhost:9222...
+2025-11-23 11:07:15 | INFO | [ШАГ 5] 👂 Прослушивание консоли браузера активировано
+2025-11-23 11:07:15 | INFO | [ШАГ 6] ✅ Успешное подключение к Chrome!
+2025-11-23 11:07:16 | INFO | [ШАГ 7] ✅ Уже на нужной странице
+2025-11-23 11:07:17 | WARNING | [ШАГ 8] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
 Issue: The email format for your events does not match the format supported. This can impact Advanced Matching and your ad performance.
 Suggestion: Go to your source code and update the format of your shared emails. It should follow 'xxx@xxx.com' format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
-2025-11-22 20:20:32 | DEBUG | [ШАГ 416] 📤 REQUEST: POST https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6
-2025-11-22 20:20:32 | DEBUG | [ШАГ 417] 📤 REQUEST: POST https://analytics.tiktok.com/api/v2/pixel
-2025-11-22 20:20:32 | DEBUG | [ШАГ 418] 📤 REQUEST: POST https://analytics.tiktok.com/api/v2/pixel/act
-2025-11-22 20:20:32 | WARNING | [ШАГ 419] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
+2025-11-23 11:07:17 | WARNING | [ШАГ 9] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
 Issue: The email format for your events does not match the format supported. This can impact Advanced Matching and your ad performance.
 Suggestion: Go to your source code and update the format of your shared emails. It should follow 'xxx@xxx.com' format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
-2025-11-22 20:20:32 | WARNING | [ШАГ 420] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect phone number format
+2025-11-23 11:07:17 | WARNING | [ШАГ 10] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect phone number format
 Issue: The phone number format for your events doesn't follow the E.164 format. This can affect Advanced Matching and your ad performance.
 Suggestion: Go to your source code and update your shared phone numbers. It should follow the E.164 format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
-2025-11-22 20:20:32 | DEBUG | [ШАГ 421] 📤 REQUEST: POST https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6
-2025-11-22 20:20:32 | DEBUG | [ШАГ 422] 📤 REQUEST: POST https://analytics.tiktok.com/api/v2/pixel
-2025-11-22 20:20:32 | WARNING | [ШАГ 423] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
+2025-11-23 11:07:19 | ERROR | [ШАГ 11] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 11:07:19 | ERROR | [ШАГ 12] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 11:07:19 | ERROR | [ШАГ 13] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 11:07:20 | ERROR | [ШАГ 14] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$item → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 11:07:20 | ERROR | [ШАГ 15] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$phoneNumberInputValue → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 11:07:20 | ERROR | [ШАГ 16] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$confirmationPhoneNumber → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 11:07:20 | ERROR | [ШАГ 17] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$phoneNumber → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 11:07:21 | ERROR | [ШАГ 18] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$currentGameCategory → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 11:07:21 | INFO | [ШАГ 19] ✍️ Имитация человека...
+2025-11-23 11:07:24 | DEBUG | [ШАГ 20] ⚪ КОНСОЛЬ БРАУЗЕРА: Download the Apollo DevTools for a better development experience: %s https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm
+2025-11-23 11:07:24 | INFO | [ШАГ 21] 📧 Email напечатан
+2025-11-23 11:07:27 | WARNING | [ШАГ 22] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
 Issue: The email format for your events does not match the format supported. This can impact Advanced Matching and your ad performance.
 Suggestion: Go to your source code and update the format of your shared emails. It should follow 'xxx@xxx.com' format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
-2025-11-22 20:20:32 | WARNING | [ШАГ 424] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect phone number format
+2025-11-23 11:07:27 | WARNING | [ШАГ 23] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect phone number format
 Issue: The phone number format for your events doesn't follow the E.164 format. This can affect Advanced Matching and your ad performance.
 Suggestion: Go to your source code and update your shared phone numbers. It should follow the E.164 format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
-2025-11-22 20:20:32 | DEBUG | [ШАГ 425] 📤 REQUEST: POST https://analytics.tiktok.com/api/v2/pixel
-2025-11-22 20:20:32 | DEBUG | [ШАГ 426] 📤 REQUEST: POST https://analytics.tiktok.com/api/v2/pixel/act
-2025-11-22 20:20:32 | DEBUG | [ШАГ 427] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/71b391dab3faaa59.js
-2025-11-22 20:20:33 | DEBUG | [ШАГ 428] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/e82734e11bcc45a5.js
-2025-11-22 20:20:33 | DEBUG | [ШАГ 429] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/7a7c22d5d4139510.js
-2025-11-22 20:20:33 | DEBUG | [ШАГ 430] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/a840ed328e1bf239.js
-2025-11-22 20:20:34 | DEBUG | [ШАГ 431] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/aa75cec7241649a6.js
-2025-11-22 20:20:36 | DEBUG | [ШАГ 432] 📤 REQUEST: POST https://analytics.tiktok.com/api/v2/pixel/inter
-2025-11-22 20:20:37 | DEBUG | [ШАГ 433] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1aed1438161bfc3f.js
-2025-11-22 20:20:37 | DEBUG | [ШАГ 434] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/74dc6bf4dae177c7.js
-2025-11-22 20:20:38 | DEBUG | [ШАГ 435] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/3462f0eecc4cf204.js
-2025-11-22 20:20:38 | DEBUG | [ШАГ 436] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/turbopack-9e9769d78eaabb44.js
-2025-11-22 20:20:38 | ERROR | [ШАГ 437] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:20:38 | ERROR | [ШАГ 438] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:20:38 | ERROR | [ШАГ 439] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:20:38 | ERROR | [ШАГ 440] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$item → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:20:39 | DEBUG | [ШАГ 441] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/55b87f03099b084e.js
-2025-11-22 20:20:39 | DEBUG | [ШАГ 442] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/270315e4b9ccd7cf.js
-2025-11-22 20:20:39 | DEBUG | [ШАГ 443] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/9b10f8f4ec42994b.js
-2025-11-22 20:20:40 | DEBUG | [ШАГ 444] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/cbfd2f23926209ef.js
-2025-11-22 20:20:40 | DEBUG | [ШАГ 445] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1273c1f95bd77229.js
-2025-11-22 20:20:40 | ERROR | [ШАГ 446] 💥 ОШИБКА в navigate_to:
-2025-11-22 20:20:40 | ERROR | [ШАГ 447] Тип: TimeoutError
-2025-11-22 20:20:40 | ERROR | [ШАГ 448] Сообщение: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://playerok.com/profile/auth", waiting until "networkidle"
-
-2025-11-22 20:20:40 | ERROR | [ШАГ 449] Traceback:
+2025-11-23 11:07:27 | ERROR | [ШАГ 24] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:07:27 | ERROR | [ШАГ 25] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:07:27 | ERROR | [ШАГ 26] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:07:27 | ERROR | [ШАГ 27] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:07:27 | ERROR | [ШАГ 28] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:07:27 | ERROR | [ШАГ 29] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:07:27 | INFO | [ШАГ 30] 🖱️ Клик отправлен. Ждем появления поля кода...
+2025-11-23 11:08:21 | INFO | [ШАГ 31] 🔐 Ввод кода: 336662
+2025-11-23 11:08:22 | DEBUG | [ШАГ 32]   ✓ Цифра 1: 3
+2025-11-23 11:08:22 | DEBUG | [ШАГ 33]   ✓ Цифра 2: 3
+2025-11-23 11:08:22 | DEBUG | [ШАГ 34]   ✓ Цифра 3: 6
+2025-11-23 11:08:23 | DEBUG | [ШАГ 35]   ✓ Цифра 4: 6
+2025-11-23 11:08:23 | DEBUG | [ШАГ 36]   ✓ Цифра 5: 6
+2025-11-23 11:08:23 | DEBUG | [ШАГ 37]   ✓ Цифра 6: 2
+2025-11-23 11:08:23 | INFO | [ШАГ 38] ✅ Код введен
+2025-11-23 11:08:23 | INFO | [ШАГ 39] 💾 HTML сохранен: user7217885105_20251123_110708_38_code_entered.html
+2025-11-23 11:08:24 | ERROR | [ШАГ 40] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 41] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 42] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 43] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 44] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 45] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 46] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 47] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 48] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 49] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 50] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 51] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 52] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 53] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 54] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 55] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 56] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 57] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:24 | ERROR | [ШАГ 58] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): WebSocket connection to 'wss://playerok.com/subscriptions' failed: 
+2025-11-23 11:08:24 | INFO | [ШАГ 59] 📸 Screenshot сохранен: user7217885105_20251123_110708_38_code_entered.png
+2025-11-23 11:08:24 | DEBUG | [ШАГ 60] 🔗 Текущий URL: https://playerok.com/profile/auth
+2025-11-23 11:08:24 | DEBUG | [ШАГ 61] ❌ НЕ НАЙДЕН | Email input: input[name='email']
+2025-11-23 11:08:24 | DEBUG | [ШАГ 62] ❌ НЕ НАЙДЕН | Submit button: button[type='submit']
+2025-11-23 11:08:24 | DEBUG | [ШАГ 63] ❌ НЕ НАЙДЕН | Code input: .react-code-input
+2025-11-23 11:08:24 | DEBUG | [ШАГ 64] ❌ НЕ НАЙДЕН | Error message: p.MuiTypography-root
+2025-11-23 11:08:24 | DEBUG | [ШАГ 65] ❌ НЕ НАЙДЕН | Alert message: .MuiAlert-message
+2025-11-23 11:08:24 | INFO | [ШАГ 66] ⏳ Ожидание входа...
+2025-11-23 11:08:25 | ERROR | [ШАГ 67] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$store': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 11:08:25 | ERROR | [ШАГ 68] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:25 | ERROR | [ШАГ 69] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:25 | ERROR | [ШАГ 70] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:25 | ERROR | [ШАГ 71] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:25 | ERROR | [ШАГ 72] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:25 | ERROR | [ШАГ 73] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 11:08:27 | INFO | [ШАГ 74] 🔗 URL после ввода кода: https://playerok.com/profile/davlat97/products
+2025-11-23 11:08:27 | INFO | [ШАГ 75] 🎉 Вход выполнен успешно!
+2025-11-23 11:08:28 | INFO | [ШАГ 76] 💾 HTML сохранен: user7217885105_20251123_110708_75_login_success.html
+2025-11-23 11:08:28 | INFO | [ШАГ 77] 📸 Screenshot сохранен: user7217885105_20251123_110708_75_login_success.png
+2025-11-23 11:08:28 | DEBUG | [ШАГ 78] 🔗 Текущий URL: https://playerok.com/profile/davlat97/products
+2025-11-23 11:08:28 | DEBUG | [ШАГ 79] ❌ НЕ НАЙДЕН | Email input: input[name='email']
+2025-11-23 11:08:28 | DEBUG | [ШАГ 80] ❌ НЕ НАЙДЕН | Submit button: button[type='submit']
+2025-11-23 11:08:28 | DEBUG | [ШАГ 81] ❌ НЕ НАЙДЕН | Code input: .react-code-input
+2025-11-23 11:08:28 | DEBUG | [ШАГ 82] ✅ ВИДИМЫЙ | Error message: p.MuiTypography-root
+2025-11-23 11:08:28 | DEBUG | [ШАГ 83] ❌ НЕ НАЙДЕН | Alert message: .MuiAlert-message
+2025-11-23 11:08:34 | ERROR | [ШАГ 84] 💥 ОШИБКА в save_code:
+2025-11-23 11:08:34 | ERROR | [ШАГ 85] Тип: TypeError
+2025-11-23 11:08:34 | ERROR | [ШАГ 86] Сообщение: add_account() takes 3 positional arguments but 4 were given
+2025-11-23 11:08:34 | ERROR | [ШАГ 87] Traceback:
 Traceback (most recent call last):
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\bot\utils\browser_manager.py", line 134, in navigate_to
-    response = await self.page.goto(url, timeout=timeout, wait_until='networkidle')
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\async_api\_generated.py", line 8992, in goto
-    await self._impl_obj.goto(
-        url=url, timeout=timeout, waitUntil=wait_until, referer=referer
-    )
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\_impl\_page.py", line 555, in goto
-    return await self._main_frame.goto(**locals_to_params(locals()))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\_impl\_frame.py", line 153, in goto
-    await self._channel.send(
-        "goto", self._navigation_timeout, locals_to_params(locals())
-    )
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
-    return await self._connection.wrap_api_call(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<3 lines>...
-    )
-    ^
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://playerok.com/profile/auth", waiting until "networkidle"
+  File "C:\Users\Neka\Desktop\кворки\playerok_bot\bot\handlers\account_mgmt.py", line 212, in process_verification_code
+    await add_account(session, user_id, data['name'], json.dumps(cookies))
+          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: add_account() takes 3 positional arguments but 4 were given
 
-
-2025-11-22 20:20:40 | INFO | [ШАГ 450] 💾 HTML сохранен: user7217885105_20251122_201938_449_navigation_error.html
-2025-11-22 20:20:40 | DEBUG | [ШАГ 451] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1c75ce541d58f828.js
-2025-11-22 20:20:41 | INFO | [ШАГ 452] 📸 Screenshot сохранен: user7217885105_20251122_201938_449_navigation_error.png
-2025-11-22 20:20:41 | DEBUG | [ШАГ 453] 🔗 Текущий URL: https://playerok.com/profile/auth
-2025-11-22 20:20:41 | DEBUG | [ШАГ 454] ✅ ВИДИМЫЙ | Email input: input[name='email']
-2025-11-22 20:20:41 | DEBUG | [ШАГ 455] ✅ ВИДИМЫЙ | Submit button: button[type='submit']
-2025-11-22 20:20:41 | DEBUG | [ШАГ 456] ❌ НЕ НАЙДЕН | Code input: .react-code-input
-2025-11-22 20:20:41 | DEBUG | [ШАГ 457] ✅ ВИДИМЫЙ | Error message: p.MuiTypography-root
-2025-11-22 20:20:41 | DEBUG | [ШАГ 458] ❌ НЕ НАЙДЕН | Alert message: .MuiAlert-message
-2025-11-22 20:20:41 | ERROR | [ШАГ 459] 💥 ОШИБКА в process_email:
-2025-11-22 20:20:41 | ERROR | [ШАГ 460] Тип: Exception
-2025-11-22 20:20:41 | ERROR | [ШАГ 461] Сообщение: Не могу перейти на страницу Playerok
-2025-11-22 20:20:41 | ERROR | [ШАГ 462] Traceback:
-Traceback (most recent call last):
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\bot\handlers\account_mgmt.py", line 136, in process_email
-    raise Exception("Не могу перейти на страницу Playerok")
-Exception: Не могу перейти на страницу Playerok
-
-2025-11-22 20:20:41 | INFO | [ШАГ 463] 🧹 Очистка ресурсов...
-2025-11-22 20:20:41 | INFO | [ШАГ 464] ✅ Ресурсы очищены
-2025-11-22 20:20:41 | ERROR | Ошибка для пользователя 7217885105: Не могу перейти на страницу Playerok
-2025-11-22 20:37:05 | INFO | Пользователь 7217885105 открыл список аккаунтов
-2025-11-22 20:37:07 | INFO | Пользователь 7217885105 начал процесс добавления аккаунта
-2025-11-22 20:37:16 | INFO | Пользователь 7217885105 ввел имя аккаунта: davlat97
-2025-11-22 20:37:31 | INFO | Пользователь 7217885105 ввел email: developerf165@gmail.com
-2025-11-22 20:37:31 | INFO | 🚀 Начало новой сессии: USER_ID=7217885105, SESSION=add_account
-2025-11-22 20:37:31 | INFO | [ШАГ 1] 🔧 Запуск Playwright...
-2025-11-22 20:37:32 | INFO | [ШАГ 2] 🌐 Открытие браузера (headless=False)...
-2025-11-22 20:37:33 | INFO | [ШАГ 3] ⚙️ Создание контекста с stealth настройками...
-2025-11-22 20:37:33 | INFO | [ШАГ 4] 📄 Открытие новой страницы...
-2025-11-22 20:37:33 | INFO | [ШАГ 5] 👂 Прослушивание консоли браузера активировано
-2025-11-22 20:37:33 | INFO | [ШАГ 6] 🌐 Запись сетевых запросов активирована
-2025-11-22 20:37:33 | INFO | [ШАГ 7] ✅ Браузер успешно открыт!
-2025-11-22 20:37:34 | INFO | [ШАГ 8] 🔗 Переход на: https://playerok.com/profile/auth
-2025-11-22 20:37:34 | DEBUG | [ШАГ 9] 📤 REQUEST: GET https://playerok.com/profile/auth
-2025-11-22 20:37:34 | DEBUG | [ШАГ 10] 📥 RESPONSE: ✅ 200 | https://playerok.com/profile/auth
-2025-11-22 20:37:34 | DEBUG | [ШАГ 11] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f2dbebe812455511.css
-2025-11-22 20:37:34 | DEBUG | [ШАГ 12] 📤 REQUEST: GET https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap
-2025-11-22 20:37:34 | DEBUG | [ШАГ 13] 📤 REQUEST: GET https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap
-2025-11-22 20:37:34 | DEBUG | [ШАГ 14] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/95e4ae0d049a7b80.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 15] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4b3b9877739fbf2a.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 16] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5ecfc164c37f3b92.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 17] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c110a1d691e80628.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 18] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6e2c6b2e2652670d.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 19] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9bea95d5a28a90fd.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 20] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/fdd24bf8fcd77437.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 21] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a35adccf070f3d19.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 22] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/72a8bab0db42c774.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 23] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/59062a45ad74bab1.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 24] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bad866fc52feecbe.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 25] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d93c829e1ca2d881.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 26] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/51b3a25cf0d963c4.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 27] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9e9b1dd984ca8888.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 28] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/797f5ff989b38e6a.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 29] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1573cbf6348b7cb5.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 30] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/962bea04429e88f1.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 31] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/7e685f1778d3f3d7.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 32] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bdc812ed03240f5f.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 33] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/12c4985ef155b547.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 34] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e465f6f325e7224.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 35] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a8e1a3e3cd788872.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 36] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ab68b917b3133774.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 37] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ed99f275cc1739b3.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 38] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/e42021a8d8a608b6.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 39] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/48b947796c851a90.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 40] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c096637ec9cb5d5d.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 41] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/29bf70feb90b2695.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 42] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/eb788547c3844573.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 43] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c5b50c2783d39ff9.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 44] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-b7061ba27d07b607.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 45] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ef4fe26c5dd22565.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 46] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/30a9cbe42cf95f4e.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 47] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f83d76cd4e62106d.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 48] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/25103e6c2e2787e6.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 49] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/0ec62e1035050d43.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 50] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d4b6bd4988b5947c.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 51] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e68d6687c468e3e.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 52] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/87d9aa976a7be6ac.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 53] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2c5562f9fa86e803.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 54] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2c1d4aca8de05551.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 55] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/701c7e13def470d3.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 56] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-1144c0f1dcf9b159.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 57] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_ssgManifest.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 58] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_buildManifest.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 59] 📤 REQUEST: GET https://telegram.org/js/pixel.js
-2025-11-22 20:37:34 | DEBUG | [ШАГ 60] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/f2dbebe812455511.css
-2025-11-22 20:37:34 | DEBUG | [ШАГ 61] 📤 REQUEST: GET https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
-2025-11-22 20:37:35 | DEBUG | [ШАГ 62] 📥 RESPONSE: ✅ 200 | https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap
-2025-11-22 20:37:35 | DEBUG | [ШАГ 63] 📥 RESPONSE: ✅ 200 | https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap
-2025-11-22 20:37:35 | DEBUG | [ШАГ 64] 📤 REQUEST: GET https://playerok.com/profile/auth
-2025-11-22 20:37:35 | DEBUG | [ШАГ 65] 📥 RESPONSE: ✅ 200 | https://playerok.com/profile/auth
-2025-11-22 20:37:35 | DEBUG | [ШАГ 66] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f2dbebe812455511.css
-2025-11-22 20:37:35 | DEBUG | [ШАГ 67] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/f2dbebe812455511.css
-2025-11-22 20:37:35 | DEBUG | [ШАГ 68] 📤 REQUEST: GET https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap
-2025-11-22 20:37:35 | DEBUG | [ШАГ 69] 📥 RESPONSE: ✅ 200 | https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap
-2025-11-22 20:37:35 | DEBUG | [ШАГ 70] 📤 REQUEST: GET https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap
-2025-11-22 20:37:35 | DEBUG | [ШАГ 71] 📥 RESPONSE: ✅ 200 | https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap
-2025-11-22 20:37:35 | DEBUG | [ШАГ 72] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/95e4ae0d049a7b80.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 73] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4b3b9877739fbf2a.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 74] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5ecfc164c37f3b92.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 75] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c110a1d691e80628.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 76] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6e2c6b2e2652670d.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 77] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9bea95d5a28a90fd.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 78] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/fdd24bf8fcd77437.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 79] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a35adccf070f3d19.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 80] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/72a8bab0db42c774.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 81] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/59062a45ad74bab1.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 82] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bad866fc52feecbe.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 83] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d93c829e1ca2d881.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 84] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/51b3a25cf0d963c4.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 85] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9e9b1dd984ca8888.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 86] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/797f5ff989b38e6a.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 87] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1573cbf6348b7cb5.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 88] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/962bea04429e88f1.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 89] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/7e685f1778d3f3d7.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 90] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bdc812ed03240f5f.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 91] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/12c4985ef155b547.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 92] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e465f6f325e7224.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 93] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a8e1a3e3cd788872.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 94] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ab68b917b3133774.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 95] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ed99f275cc1739b3.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 96] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/e42021a8d8a608b6.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 97] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/48b947796c851a90.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 98] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c096637ec9cb5d5d.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 99] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/29bf70feb90b2695.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 100] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/eb788547c3844573.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 101] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c5b50c2783d39ff9.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 102] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-b7061ba27d07b607.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 103] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ef4fe26c5dd22565.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 104] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/30a9cbe42cf95f4e.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 105] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f83d76cd4e62106d.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 106] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/25103e6c2e2787e6.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 107] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/0ec62e1035050d43.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 108] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d4b6bd4988b5947c.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 109] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e68d6687c468e3e.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 110] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/87d9aa976a7be6ac.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 111] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2c5562f9fa86e803.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 112] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2c1d4aca8de05551.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 113] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/701c7e13def470d3.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 114] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-1144c0f1dcf9b159.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 115] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_ssgManifest.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 116] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_buildManifest.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 117] 📤 REQUEST: GET https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
-2025-11-22 20:37:35 | DEBUG | [ШАГ 118] 📤 REQUEST: GET https://telegram.org/js/pixel.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 119] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/95e4ae0d049a7b80.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 120] 📥 RESPONSE: ✅ 200 | https://telegram.org/js/pixel.js
-2025-11-22 20:37:35 | DEBUG | [ШАГ 121] 📤 REQUEST: POST https://telegram.org/pxl
-2025-11-22 20:37:35 | DEBUG | [ШАГ 122] 📥 RESPONSE: ✅ 200 | https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
-2025-11-22 20:37:35 | DEBUG | [ШАГ 123] 📥 RESPONSE: ✅ 200 | https://telegram.org/pxl
-2025-11-22 20:37:37 | DEBUG | [ШАГ 124] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4b3b9877739fbf2a.js
-2025-11-22 20:37:37 | DEBUG | [ШАГ 125] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5ecfc164c37f3b92.js
-2025-11-22 20:37:37 | DEBUG | [ШАГ 126] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/c110a1d691e80628.js
-2025-11-22 20:37:37 | DEBUG | [ШАГ 127] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/6e2c6b2e2652670d.js
-2025-11-22 20:37:38 | DEBUG | [ШАГ 128] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/9bea95d5a28a90fd.js
-2025-11-22 20:37:38 | DEBUG | [ШАГ 129] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/fdd24bf8fcd77437.js
-2025-11-22 20:37:38 | DEBUG | [ШАГ 130] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/a35adccf070f3d19.js
-2025-11-22 20:37:38 | DEBUG | [ШАГ 131] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/72a8bab0db42c774.js
-2025-11-22 20:37:39 | DEBUG | [ШАГ 132] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/59062a45ad74bab1.js
-2025-11-22 20:37:39 | DEBUG | [ШАГ 133] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/bad866fc52feecbe.js
-2025-11-22 20:37:39 | DEBUG | [ШАГ 134] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d93c829e1ca2d881.js
-2025-11-22 20:37:39 | DEBUG | [ШАГ 135] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/51b3a25cf0d963c4.js
-2025-11-22 20:37:39 | DEBUG | [ШАГ 136] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/9e9b1dd984ca8888.js
-2025-11-22 20:37:40 | DEBUG | [ШАГ 137] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/797f5ff989b38e6a.js
-2025-11-22 20:37:41 | DEBUG | [ШАГ 138] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1573cbf6348b7cb5.js
-2025-11-22 20:37:41 | DEBUG | [ШАГ 139] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/962bea04429e88f1.js
-2025-11-22 20:37:42 | DEBUG | [ШАГ 140] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/7e685f1778d3f3d7.js
-2025-11-22 20:37:42 | DEBUG | [ШАГ 141] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/bdc812ed03240f5f.js
-2025-11-22 20:37:44 | DEBUG | [ШАГ 142] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/12c4985ef155b547.js
-2025-11-22 20:37:44 | DEBUG | [ШАГ 143] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5e465f6f325e7224.js
-2025-11-22 20:37:45 | DEBUG | [ШАГ 144] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/a8e1a3e3cd788872.js
-2025-11-22 20:37:45 | DEBUG | [ШАГ 145] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/ab68b917b3133774.js
-2025-11-22 20:37:49 | DEBUG | [ШАГ 146] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/e42021a8d8a608b6.js
-2025-11-22 20:37:49 | DEBUG | [ШАГ 147] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/ed99f275cc1739b3.js
-2025-11-22 20:37:51 | DEBUG | [ШАГ 148] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/48b947796c851a90.js
-2025-11-22 20:37:52 | DEBUG | [ШАГ 149] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/c096637ec9cb5d5d.js
-2025-11-22 20:37:53 | DEBUG | [ШАГ 150] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/29bf70feb90b2695.js
-2025-11-22 20:37:53 | DEBUG | [ШАГ 151] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/eb788547c3844573.js
-2025-11-22 20:37:55 | DEBUG | [ШАГ 152] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/c5b50c2783d39ff9.js
-2025-11-22 20:37:55 | DEBUG | [ШАГ 153] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/turbopack-b7061ba27d07b607.js
-2025-11-22 20:37:56 | DEBUG | [ШАГ 154] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/ef4fe26c5dd22565.js
-2025-11-22 20:37:56 | DEBUG | [ШАГ 155] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/30a9cbe42cf95f4e.js
-2025-11-22 20:37:56 | DEBUG | [ШАГ 156] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/f83d76cd4e62106d.js
-2025-11-22 20:37:56 | DEBUG | [ШАГ 157] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/25103e6c2e2787e6.js
-2025-11-22 20:37:56 | DEBUG | [ШАГ 158] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/0ec62e1035050d43.js
-2025-11-22 20:37:57 | DEBUG | [ШАГ 159] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d4b6bd4988b5947c.js
-2025-11-22 20:38:00 | DEBUG | [ШАГ 160] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5e68d6687c468e3e.js
-2025-11-22 20:38:00 | DEBUG | [ШАГ 161] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/87d9aa976a7be6ac.js
-2025-11-22 20:38:01 | DEBUG | [ШАГ 162] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2c5562f9fa86e803.js
-2025-11-22 20:38:01 | DEBUG | [ШАГ 163] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2c1d4aca8de05551.js
-2025-11-22 20:38:02 | DEBUG | [ШАГ 164] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/701c7e13def470d3.js
-2025-11-22 20:38:02 | DEBUG | [ШАГ 165] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/turbopack-1144c0f1dcf9b159.js
-2025-11-22 20:38:02 | DEBUG | [ШАГ 166] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/3569e863f708bdee.js
-2025-11-22 20:38:02 | DEBUG | [ШАГ 167] 📤 REQUEST: GET https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_clientMiddlewareManifest.json
-2025-11-22 20:38:02 | DEBUG | [ШАГ 168] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_ssgManifest.js
-2025-11-22 20:38:02 | DEBUG | [ШАГ 169] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_buildManifest.js
-2025-11-22 20:38:02 | DEBUG | [ШАГ 170] 📤 REQUEST: GET https://playerok.com/cdn-cgi/challenge-platform/scripts/jsd/main.js
-2025-11-22 20:38:02 | DEBUG | [ШАГ 171] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/cRyU5ND0d43Jj1kIVf5N5/_clientMiddlewareManifest.json
-2025-11-22 20:38:02 | DEBUG | [ШАГ 172] 📤 REQUEST: POST https://playerok.com/rest-api/feature-flags
-2025-11-22 20:38:02 | DEBUG | [ШАГ 173] 📤 REQUEST: POST https://playerok.com/rest-api/feature-flags
-2025-11-22 20:38:02 | DEBUG | [ШАГ 174] 📤 REQUEST: GET https://www.googletagmanager.com/gtag/js?id=G-JVXCH40TY4
-2025-11-22 20:38:02 | DEBUG | [ШАГ 175] 📤 REQUEST: GET https://vk.com/js/api/openapi.js?169
-2025-11-22 20:38:02 | DEBUG | [ШАГ 176] 📤 REQUEST: GET https://www.googletagmanager.com/gtm.js?id=GTM-PLBQR4J&gtm_auth=&gtm_preview=&gtm_cookies_win=x
-2025-11-22 20:38:02 | DEBUG | [ШАГ 177] 📤 REQUEST: GET https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2
-2025-11-22 20:38:02 | DEBUG | [ШАГ 178] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/3569e863f708bdee.js
-2025-11-22 20:38:02 | DEBUG | [ШАГ 179] 📥 RESPONSE: ❌ 302 | https://playerok.com/cdn-cgi/challenge-platform/scripts/jsd/main.js
-2025-11-22 20:38:02 | DEBUG | [ШАГ 180] 📤 REQUEST: GET https://playerok.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/13c98df4ef2d/main.js?
-2025-11-22 20:38:02 | DEBUG | [ШАГ 181] 📤 REQUEST: POST https://playerok.com/graphql
-2025-11-22 20:38:02 | DEBUG | [ШАГ 182] 📥 RESPONSE: ✅ 201 | https://playerok.com/rest-api/feature-flags
-2025-11-22 20:38:02 | DEBUG | [ШАГ 183] 📥 RESPONSE: ✅ 201 | https://playerok.com/rest-api/feature-flags
-2025-11-22 20:38:03 | DEBUG | [ШАГ 184] 📥 RESPONSE: ✅ 200 | https://playerok.com/graphql
-2025-11-22 20:38:03 | DEBUG | [ШАГ 185] 📤 REQUEST: GET https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2
-2025-11-22 20:38:03 | DEBUG | [ШАГ 186] 📤 REQUEST: GET https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2
-2025-11-22 20:38:03 | DEBUG | [ШАГ 187] 📤 REQUEST: GET https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2
-2025-11-22 20:38:03 | DEBUG | [ШАГ 188] 📤 REQUEST: GET https://assets.playerok.com/web-app/images/Icons/VK.svg
-2025-11-22 20:38:03 | DEBUG | [ШАГ 189] 📤 REQUEST: GET https://assets.playerok.com/web-app/images/Icons/Google.svg
-2025-11-22 20:38:03 | DEBUG | [ШАГ 190] 📥 RESPONSE: ✅ 200 | https://playerok.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/13c98df4ef2d/main.js?
-2025-11-22 20:38:03 | DEBUG | [ШАГ 191] 📤 REQUEST: POST https://playerok.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/13c98df4ef2d/0.23888428571960443:1763824418:ivUTemtg6brZu8JxajLPydpw7POYrNxo-Wa3J-4wxZ0/9a29824849d680fa
-2025-11-22 20:38:03 | DEBUG | [ШАГ 192] 📥 RESPONSE: ✅ 200 | https://assets.playerok.com/web-app/images/Icons/Google.svg
-2025-11-22 20:38:03 | DEBUG | [ШАГ 193] 📥 RESPONSE: ✅ 200 | https://assets.playerok.com/web-app/images/Icons/VK.svg
-2025-11-22 20:38:03 | DEBUG | [ШАГ 194] 📥 RESPONSE: ❌ 302 | https://vk.com/js/api/openapi.js?169
-2025-11-22 20:38:03 | DEBUG | [ШАГ 195] 📤 REQUEST: GET https://vk.com/dist/public/api/openapi.6ed04a4cc80655f4384429e1d969f6ff.js?169
-2025-11-22 20:38:03 | DEBUG | [ШАГ 196] 📤 REQUEST: GET https://playerok.com/graphql?operationName=publicTestimonials&variables=%7B%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%224483d6e7fcc55888796d93564d579da24a8f9706f7e88af7618b656e0c4a59b6%22%7D%7D
-2025-11-22 20:38:03 | DEBUG | [ШАГ 197] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/8b6466f601eac995.js
-2025-11-22 20:38:03 | DEBUG | [ШАГ 198] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4641c30656ac8918.js
-2025-11-22 20:38:03 | DEBUG | [ШАГ 199] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d062fefdd937c478.js
-2025-11-22 20:38:03 | DEBUG | [ШАГ 200] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bcf4bc109fe5faa7.js
-2025-11-22 20:38:03 | DEBUG | [ШАГ 201] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5e9e8d9ff1f1e757.js
-2025-11-22 20:38:03 | DEBUG | [ШАГ 202] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6897037dac6fae58.js
-2025-11-22 20:38:03 | DEBUG | [ШАГ 203] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/06b3400b789e8d3b.js
-2025-11-22 20:38:03 | DEBUG | [ШАГ 204] 📥 RESPONSE: ✅ 200 | https://playerok.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/13c98df4ef2d/0.23888428571960443:1763824418:ivUTemtg6brZu8JxajLPydpw7POYrNxo-Wa3J-4wxZ0/9a29824849d680fa
-2025-11-22 20:38:04 | DEBUG | [ШАГ 205] 📥 RESPONSE: ✅ 200 | https://playerok.com/graphql?operationName=publicTestimonials&variables=%7B%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%224483d6e7fcc55888796d93564d579da24a8f9706f7e88af7618b656e0c4a59b6%22%7D%7D
-2025-11-22 20:38:04 | DEBUG | [ШАГ 206] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4e727dda1479630c.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 207] 📥 RESPONSE: ✅ 200 | https://vk.com/dist/public/api/openapi.6ed04a4cc80655f4384429e1d969f6ff.js?169
-2025-11-22 20:38:04 | DEBUG | [ШАГ 208] 📤 REQUEST: GET https://vk.com/rtrg?p=VK-RTRG-1485863-7UY7K&metatag_url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&metatag_title=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok
-2025-11-22 20:38:04 | DEBUG | [ШАГ 209] 📥 RESPONSE: ✅ 200 | https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2
-2025-11-22 20:38:04 | DEBUG | [ШАГ 210] 📥 RESPONSE: ✅ 200 | https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2
-2025-11-22 20:38:04 | DEBUG | [ШАГ 211] 📥 RESPONSE: ✅ 200 | https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2
-2025-11-22 20:38:04 | DEBUG | [ШАГ 212] 📥 RESPONSE: ✅ 200 | https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2
-2025-11-22 20:38:04 | DEBUG | [ШАГ 213] 📥 RESPONSE: ✅ 200 | https://www.googletagmanager.com/gtag/js?id=G-JVXCH40TY4
-2025-11-22 20:38:04 | DEBUG | [ШАГ 214] 📤 REQUEST: POST https://www.google-analytics.com/g/collect?v=2&tid=G-JVXCH40TY4&gtm=45je5bi1v886483595za200zd886483595&_p=1763825882791&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=904037884.1763825884&ul=ru-ru&sr=1920x1080&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_prs=gs&_s=1&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~115583767~115616985~115938465~115938468~116184927~116184929~116217636~116217638&sid=1763825884&sct=1&seg=0&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dr=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&en=page_view&_fv=2&_nsi=1&_ss=1&_ee=1&tfd=29089
-2025-11-22 20:38:04 | DEBUG | [ШАГ 215] 📥 RESPONSE: ✅ 200 | https://vk.com/rtrg?p=VK-RTRG-1485863-7UY7K&metatag_url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&metatag_title=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok
-2025-11-22 20:38:04 | DEBUG | [ШАГ 216] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/8b6466f601eac995.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 217] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d062fefdd937c478.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 218] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4641c30656ac8918.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 219] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/bcf4bc109fe5faa7.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 220] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5e9e8d9ff1f1e757.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 221] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/6897037dac6fae58.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 222] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/8b6466f601eac995.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 223] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d062fefdd937c478.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 224] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4641c30656ac8918.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 225] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bcf4bc109fe5faa7.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 226] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6897037dac6fae58.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 227] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/8b6466f601eac995.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 228] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/55b87f03099b084e.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 229] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2592d63c599b9cde.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 230] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/270315e4b9ccd7cf.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 231] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/9b10f8f4ec42994b.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 232] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/8d334d6400fc13bc.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 233] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/915c2c86066bf8c2.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 234] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/cbfd2f23926209ef.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 235] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/57c23fbb93bf3610.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 236] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1273c1f95bd77229.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 237] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d9286f46460795bf.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 238] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1c75ce541d58f828.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 239] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1cf1144d49611114.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 240] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5ded08890103a008.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 241] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/513b2a688dd2d9a8.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 242] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1ae8d6493c262726.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 243] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/de023b7bd70f9241.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 244] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5878ab3fe3a8d1cd.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 245] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1aed1438161bfc3f.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 246] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/e82734e11bcc45a5.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 247] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/7a7c22d5d4139510.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 248] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/99cc9b209755faf2.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 249] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/aa75cec7241649a6.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 250] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/81fda2cd590451d0.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 251] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/16aa2df3bbecb51b.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 252] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/b8be4352d5cb0e3a.css
-2025-11-22 20:38:04 | DEBUG | [ШАГ 253] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/e76dd2e223444ec1.css
-2025-11-22 20:38:04 | DEBUG | [ШАГ 254] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-e1a6009bc7c23795.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 255] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d062fefdd937c478.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 256] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4641c30656ac8918.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 257] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/bcf4bc109fe5faa7.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 258] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/6897037dac6fae58.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 259] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/75fa3faed7a35a67.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 260] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/fbb439afd365c7a5.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 261] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/cd167e893d547cf2.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 262] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/eaf873c299220554.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 263] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/53ccbc85df847137.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 264] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a67cc95dfd4d4c57.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 265] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/11120ec0e1c071b3.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 266] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/49f6fbab1e70e7fc.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 267] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-b9b6a6e00c225a85.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 268] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2df0d93ab56eaa80.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 269] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/7e34918376d3ca49.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 270] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/b2d62f29e25e9934.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 271] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f4ddf707939c43ca.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 272] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ddee2ad779852e13.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 273] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/b22e88753498684f.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 274] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4a2a593ffedf79f8.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 275] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/007439077464d03a.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 276] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/2f72363184d1c0d8.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 277] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/cb212b0900c84389.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 278] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/d4486ca058ebcdc5.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 279] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/71b391dab3faaa59.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 280] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a840ed328e1bf239.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 281] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/74dc6bf4dae177c7.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 282] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/3462f0eecc4cf204.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 283] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-9e9769d78eaabb44.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 284] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/5eac1bc71c67b8d5.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 285] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c7d2ee13c4db2b34.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 286] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/141f2b894e66b6ed.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 287] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/bfc8cda596078d4d.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 288] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ed266daae74de923.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 289] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/35bc900d225f3691.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 290] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/1285a7ac5469d196.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 291] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/30080dc07927d3d2.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 292] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/ae80c04861e1d142.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 293] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/b2383ef84c6bf6a0.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 294] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a9f7814307f1e35e.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 295] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/54715b547e09fb57.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 296] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/cc336b583d4a2457.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 297] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a342bffb6af2061b.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 298] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a04c9196134fa972.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 299] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/113dfa7c5b2b88a9.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 300] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/96cb15eaa190bb07.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 301] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/c5bed43163681a45.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 302] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f2af8497a77deb9b.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 303] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/62601296255e007a.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 304] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-e1d494ee2daa10ed.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 305] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/6e71c8be5433a114.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 306] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/0e10ad19e4f0602f.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 307] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/a315604a75e73f41.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 308] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/8357c8f67370c26c.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 309] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/323793f8a39236ec.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 310] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/43d83e28f54c15d5.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 311] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/f55a9cc83c40b396.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 312] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/3084260224813472.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 313] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-9d4d04f002e9b406.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 314] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/06b3400b789e8d3b.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 315] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4e727dda1479630c.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 316] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/06b3400b789e8d3b.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 317] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4e727dda1479630c.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 318] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/b8be4352d5cb0e3a.css
-2025-11-22 20:38:04 | DEBUG | [ШАГ 319] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/e76dd2e223444ec1.css
-2025-11-22 20:38:04 | DEBUG | [ШАГ 320] 📥 RESPONSE: ✅ 204 | https://www.google-analytics.com/g/collect?v=2&tid=G-JVXCH40TY4&gtm=45je5bi1v886483595za200zd886483595&_p=1763825882791&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=904037884.1763825884&ul=ru-ru&sr=1920x1080&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_prs=gs&_s=1&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~115583767~115616985~115938465~115938468~116184927~116184929~116217636~116217638&sid=1763825884&sct=1&seg=0&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dr=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&en=page_view&_fv=2&_nsi=1&_ss=1&_ee=1&tfd=29089
-2025-11-22 20:38:04 | DEBUG | [ШАГ 321] 📥 RESPONSE: ✅ 200 | https://www.googletagmanager.com/gtm.js?id=GTM-PLBQR4J&gtm_auth=&gtm_preview=&gtm_cookies_win=x
-2025-11-22 20:38:04 | DEBUG | [ШАГ 322] 📤 REQUEST: GET https://www.googletagmanager.com/gtag/js?id=AW-16816174378&cx=c&gtm=4e5bi1
-2025-11-22 20:38:04 | DEBUG | [ШАГ 323] 📤 REQUEST: GET https://top-fwz1.mail.ru/js/code.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 324] 📤 REQUEST: GET https://mc.yandex.ru/metrika/tag.js
-2025-11-22 20:38:04 | DEBUG | [ШАГ 325] 📤 REQUEST: GET https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=D3OFSBRC77UED4260FFG&lib=ttq
-2025-11-22 20:38:04 | DEBUG | [ШАГ 326] 📤 REQUEST: GET https://ad.adriver.ru/cgi-bin/rle.cgi?sid=231450&bt=62&gid1=GA1.1.904037884.1763825884&loc=https%253A%252F%252Fplayerok.com%252Fprofile%252Fauth&rnd=490394&tail256=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth
-2025-11-22 20:38:05 | DEBUG | [ШАГ 327] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/55b87f03099b084e.js
-2025-11-22 20:38:05 | DEBUG | [ШАГ 328] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/270315e4b9ccd7cf.js
-2025-11-22 20:38:05 | DEBUG | [ШАГ 329] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2592d63c599b9cde.js
-2025-11-22 20:38:05 | DEBUG | [ШАГ 330] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/9b10f8f4ec42994b.js
-2025-11-22 20:38:06 | DEBUG | [ШАГ 331] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/8d334d6400fc13bc.js
-2025-11-22 20:38:06 | DEBUG | [ШАГ 332] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/915c2c86066bf8c2.js
-2025-11-22 20:38:06 | DEBUG | [ШАГ 333] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/cbfd2f23926209ef.js
-2025-11-22 20:38:07 | DEBUG | [ШАГ 334] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/57c23fbb93bf3610.js
-2025-11-22 20:38:07 | DEBUG | [ШАГ 335] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1273c1f95bd77229.js
-2025-11-22 20:38:08 | DEBUG | [ШАГ 336] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/d9286f46460795bf.js
-2025-11-22 20:38:08 | DEBUG | [ШАГ 337] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1c75ce541d58f828.js
-2025-11-22 20:38:08 | DEBUG | [ШАГ 338] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1cf1144d49611114.js
-2025-11-22 20:38:09 | DEBUG | [ШАГ 339] 📤 REQUEST: POST https://www.google-analytics.com/g/collect?v=2&tid=G-JVXCH40TY4&gtm=45je5bi1v886483595za200zd886483595&_p=1763825882791&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=904037884.1763825884&ul=ru-ru&sr=1920x1080&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AEAAAAQ&_s=2&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~115583767~115616985~115938465~115938468~116184927~116184929~116217636~116217638&sid=1763825884&sct=1&seg=0&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dr=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&en=scroll&epn.percent_scrolled=90&_et=19&tfd=34123
-2025-11-22 20:38:09 | DEBUG | [ШАГ 340] 📥 RESPONSE: ✅ 204 | https://www.google-analytics.com/g/collect?v=2&tid=G-JVXCH40TY4&gtm=45je5bi1v886483595za200zd886483595&_p=1763825882791&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=904037884.1763825884&ul=ru-ru&sr=1920x1080&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AEAAAAQ&_s=2&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~115583767~115616985~115938465~115938468~116184927~116184929~116217636~116217638&sid=1763825884&sct=1&seg=0&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dr=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&en=scroll&epn.percent_scrolled=90&_et=19&tfd=34123
-2025-11-22 20:38:09 | DEBUG | [ШАГ 341] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5ded08890103a008.js
-2025-11-22 20:38:10 | DEBUG | [ШАГ 342] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/513b2a688dd2d9a8.js
-2025-11-22 20:38:10 | DEBUG | [ШАГ 343] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1ae8d6493c262726.js
-2025-11-22 20:38:12 | DEBUG | [ШАГ 344] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/de023b7bd70f9241.js
-2025-11-22 20:38:12 | DEBUG | [ШАГ 345] ⚪ КОНСОЛЬ БРАУЗЕРА: Download the Apollo DevTools for a better development experience: %s https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm
-2025-11-22 20:38:12 | DEBUG | [ШАГ 346] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/5878ab3fe3a8d1cd.js
-2025-11-22 20:38:14 | DEBUG | [ШАГ 347] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/1aed1438161bfc3f.js
-2025-11-22 20:38:14 | DEBUG | [ШАГ 348] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/06b3400b789e8d3b.js
-2025-11-22 20:38:14 | DEBUG | [ШАГ 349] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/4ff498c4034edf7c.js
-2025-11-22 20:38:14 | DEBUG | [ШАГ 350] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-198d55baa9b9cbf2.js
-2025-11-22 20:38:14 | DEBUG | [ШАГ 351] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4e727dda1479630c.js
-2025-11-22 20:38:14 | DEBUG | [ШАГ 352] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/67610e9fc648bcc4.js
-2025-11-22 20:38:14 | DEBUG | [ШАГ 353] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/e21887c3d1a689d1.js
-2025-11-22 20:38:14 | DEBUG | [ШАГ 354] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/fedd1856166fcdd5.js
-2025-11-22 20:38:14 | DEBUG | [ШАГ 355] 📤 REQUEST: GET https://playerok.com/_next/static/chunks/turbopack-f235298ce8d67dc3.js
-2025-11-22 20:38:15 | DEBUG | [ШАГ 356] 📥 RESPONSE: ✅ 200 | https://top-fwz1.mail.ru/js/code.js
-2025-11-22 20:38:15 | DEBUG | [ШАГ 357] 📤 REQUEST: GET https://privacy-cs.mail.ru/static/sync-loader.js
-2025-11-22 20:38:15 | DEBUG | [ШАГ 358] 📤 REQUEST: GET https://top-fwz1.mail.ru/js/dyn-goal-config.js?ids=3580518
-2025-11-22 20:38:15 | DEBUG | [ШАГ 359] 📤 REQUEST: GET https://top-fwz1.mail.ru/counter?_=0.7726079874933252;id=3580518;u=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;r=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;title=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok;s=1920*1080;vp=1905*1080;touch=0;hds=1;sid=bb630526d8f705f4;ver=60.6.0;tz=-180%2FEurope%2FMoscow;st=1763825855492;ct=39956/39989/39989//29699;rt=29700/10239/0/0/0/29700/0/0/0/0/0/0/0/39939;gl=u;ni=3.05//4g/300/0/;lvid=1763825895209%3A1763825895217%3A1%3A17e163eab7f829ea001d8c1be752df27;opts=dl%2Cjst-gtag-vk;visible=true;js=13
-2025-11-22 20:38:15 | DEBUG | [ШАГ 360] 📥 RESPONSE: ✅ 200 | https://top-fwz1.mail.ru/js/dyn-goal-config.js?ids=3580518
-2025-11-22 20:38:15 | DEBUG | [ШАГ 361] 📥 RESPONSE: ✅ 200 | https://top-fwz1.mail.ru/counter?_=0.7726079874933252;id=3580518;u=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;r=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth;title=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok;s=1920*1080;vp=1905*1080;touch=0;hds=1;sid=bb630526d8f705f4;ver=60.6.0;tz=-180%2FEurope%2FMoscow;st=1763825855492;ct=39956/39989/39989//29699;rt=29700/10239/0/0/0/29700/0/0/0/0/0/0/0/39939;gl=u;ni=3.05//4g/300/0/;lvid=1763825895209%3A1763825895217%3A1%3A17e163eab7f829ea001d8c1be752df27;opts=dl%2Cjst-gtag-vk;visible=true;js=13
-2025-11-22 20:38:15 | DEBUG | [ШАГ 362] 📥 RESPONSE: ✅ 200 | https://www.googletagmanager.com/gtag/js?id=AW-16816174378&cx=c&gtm=4e5bi1
-2025-11-22 20:38:15 | DEBUG | [ШАГ 363] 📤 REQUEST: POST https://www.google.com/ccm/collect?frm=0&tid=AW-16816174378&en=page_view&dr=playerok.com&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&scrsrc=www.googletagmanager.com&rnd=2105413931.1763825896&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&auid=1798862098.1763825896&navt=r&npa=0&gtm=45be5bi1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~105322304~105446120~115583767~115938465~115938469~116184927~116184929~116217636~116217638&tft=1763825895521&tfd=40300&apve=1&apvf=f
-2025-11-22 20:38:15 | DEBUG | [ШАГ 364] 📤 REQUEST: GET https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16816174378/?random=1763825895505&cv=11&fst=1763825895505&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~105322304~105446120~115583767~115938465~115938469~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1798862098.1763825896&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=4
-2025-11-22 20:38:15 | DEBUG | [ШАГ 365] 📤 REQUEST: GET https://www.googletagmanager.com/static/service_worker/5ba0/sw_iframe.html?origin=https%3A%2F%2Fplayerok.com
-2025-11-22 20:38:15 | DEBUG | [ШАГ 366] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/e82734e11bcc45a5.js
-2025-11-22 20:38:15 | DEBUG | [ШАГ 367] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/metrika/tag.js
-2025-11-22 20:38:15 | DEBUG | [ШАГ 368] 📤 REQUEST: GET https://mc.yandex.ru/metrika/advert.gif
-2025-11-22 20:38:15 | DEBUG | [ШАГ 369] 📤 REQUEST: GET https://mc.yandex.ru/watch/88068061?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&nohit=1&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&browser-info=pv%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1714722626673%3Ahid%3A435997057%3Az%3A180%3Ai%3A20251122183815%3Aet%3A1763825896%3Ac%3A1%3Arn%3A305750252%3Au%3A1763825896316525892%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Ans%3A1763825855221%3Agi%3AR0ExLjEuOTA0MDM3ODg0LjE3NjM4MjU4ODQ%3D%3Arqnl%3A1%3Ast%3A1763825896%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)clc(0-0-0)aw(1)rcm(0)cdl(na)eco(92865284)ti(1)
-2025-11-22 20:38:15 | DEBUG | [ШАГ 370] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/7a7c22d5d4139510.js
-2025-11-22 20:38:15 | DEBUG | [ШАГ 371] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/metrika/advert.gif
-2025-11-22 20:38:15 | DEBUG | [ШАГ 372] 📥 RESPONSE: ❌ 302 | https://mc.yandex.ru/watch/88068061?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&nohit=1&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&browser-info=pv%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1714722626673%3Ahid%3A435997057%3Az%3A180%3Ai%3A20251122183815%3Aet%3A1763825896%3Ac%3A1%3Arn%3A305750252%3Au%3A1763825896316525892%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Ans%3A1763825855221%3Agi%3AR0ExLjEuOTA0MDM3ODg0LjE3NjM4MjU4ODQ%3D%3Arqnl%3A1%3Ast%3A1763825896%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)clc(0-0-0)aw(1)rcm(0)cdl(na)eco(92865284)ti(1)
-2025-11-22 20:38:15 | DEBUG | [ШАГ 373] 📤 REQUEST: GET https://mc.yandex.ru/watch/88068061/1?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&nohit=1&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&browser-info=pv%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1714722626673%3Ahid%3A435997057%3Az%3A180%3Ai%3A20251122183815%3Aet%3A1763825896%3Ac%3A1%3Arn%3A305750252%3Au%3A1763825896316525892%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Ans%3A1763825855221%3Agi%3AR0ExLjEuOTA0MDM3ODg0LjE3NjM4MjU4ODQ%3D%3Arqnl%3A1%3Ast%3A1763825896%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr%2814%29clc%280-0-0%29aw%281%29rcm%280%29cdl%28na%29eco%2892865284%29ti%281%29&redirnss=1
-2025-11-22 20:38:16 | DEBUG | [ШАГ 374] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/watch/88068061/1?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&nohit=1&charset=utf-8&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&browser-info=pv%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A0%3Als%3A1714722626673%3Ahid%3A435997057%3Az%3A180%3Ai%3A20251122183815%3Aet%3A1763825896%3Ac%3A1%3Arn%3A305750252%3Au%3A1763825896316525892%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Ans%3A1763825855221%3Agi%3AR0ExLjEuOTA0MDM3ODg0LjE3NjM4MjU4ODQ%3D%3Arqnl%3A1%3Ast%3A1763825896%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr%2814%29clc%280-0-0%29aw%281%29rcm%280%29cdl%28na%29eco%2892865284%29ti%281%29&redirnss=1
-2025-11-22 20:38:16 | DEBUG | [ШАГ 375] 📥 RESPONSE: ✅ 200 | https://www.googletagmanager.com/static/service_worker/5ba0/sw_iframe.html?origin=https%3A%2F%2Fplayerok.com
-2025-11-22 20:38:16 | DEBUG | [ШАГ 376] 📥 RESPONSE: ❌ 302 | https://ad.adriver.ru/cgi-bin/rle.cgi?sid=231450&bt=62&gid1=GA1.1.904037884.1763825884&loc=https%253A%252F%252Fplayerok.com%252Fprofile%252Fauth&rnd=490394&tail256=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth
-2025-11-22 20:38:16 | DEBUG | [ШАГ 377] 📤 REQUEST: GET https://ad.adriver.ru/cgi-bin/rle.cgi?sid=231450&bt=62&gid1=GA1.1.904037884.1763825884&loc=https%253A%252F%252Fplayerok.com%252Fprofile%252Fauth&rnd=490394&tail256=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&tuid=-5061668789
-2025-11-22 20:38:16 | DEBUG | [ШАГ 378] 📥 RESPONSE: ✅ 200 | https://privacy-cs.mail.ru/static/sync-loader.js
-2025-11-22 20:38:16 | DEBUG | [ШАГ 379] 📥 RESPONSE: ✅ 200 | https://www.google.com/ccm/collect?frm=0&tid=AW-16816174378&en=page_view&dr=playerok.com&dl=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&scrsrc=www.googletagmanager.com&rnd=2105413931.1763825896&dt=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&auid=1798862098.1763825896&navt=r&npa=0&gtm=45be5bi1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~105322304~105446120~115583767~115938465~115938469~116184927~116184929~116217636~116217638&tft=1763825895521&tfd=40300&apve=1&apvf=f
-2025-11-22 20:38:16 | DEBUG | [ШАГ 380] 📥 RESPONSE: ✅ 200 | https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16816174378/?random=1763825895505&cv=11&fst=1763825895505&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~105322304~105446120~115583767~115938465~115938469~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1798862098.1763825896&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=4
-2025-11-22 20:38:16 | DEBUG | [ШАГ 381] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/99cc9b209755faf2.js
-2025-11-22 20:38:16 | DEBUG | [ШАГ 382] 📤 REQUEST: GET https://mc.yandex.ru/watch/88068061?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&site-info=%7B%22title%22%3A%22%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BF%D0%BB%D0%B5%D0%B9%D1%81%20%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D1%85%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BE%D0%B2%20%D0%B8%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20-%20Playerok%22%7D&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&hittoken=1763825896_861ae4446db0fd266f68c6ffd8f0dbfd89a14c809be156e63339f414fe7b77ee&browser-info=pv%3A1%3Aar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A1%3Als%3A1714722626673%3Ahid%3A435997057%3Az%3A180%3Ai%3A20251122183816%3Aet%3A1763825896%3Ac%3A1%3Arn%3A382712071%3Arqn%3A1%3Au%3A1763825896316525892%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Afp%3A28328%3Awv%3A2%3Ads%3A0%2C0%2C152%2C6%2C3%2C0%2C%2C89%2C2%2C%2C%2C%2C27456%3Aco%3A0%3Ans%3A1763825855221%3Agi%3AR0ExLjEuOTA0MDM3ODg0LjE3NjM4MjU4ODQ%3D%3Aadb%3A2%3Arqnl%3A1%3Ast%3A1763825897%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)mc(h-1)clc(0-0-0)rqnt(1)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)ti(1)
-2025-11-22 20:38:16 | DEBUG | [ШАГ 383] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/aa75cec7241649a6.js
-2025-11-22 20:38:16 | DEBUG | [ШАГ 384] 📤 REQUEST: GET https://www.google.com/pagead/1p-user-list/16816174378/?random=1763825895505&cv=11&fst=1763823600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~105322304~105446120~115583767~115938465~115938469~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1798862098.1763825896&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=3&is_vtc=1&cid=CAQSfwDCSxrRzxNwiLaGRyjLuEqCwUh0PXoNQuNfE69Wjjegj9hXui52fWxJUON4G4OYx5bq14LZyZHQFFku8n7QNxWd5RHNv1N1rJ9yv9ZcWZLBaHM6yURBsI4tQCdjvfBZoCHk009g1okdUX_xm1u3pfLZO7dBLm3b3ARhVQ5t968&random=1777599601&rmt_tld=0&ipr=y
-2025-11-22 20:38:16 | DEBUG | [ШАГ 385] 📤 REQUEST: GET https://www.google.com.tj/pagead/1p-user-list/16816174378/?random=1763825895505&cv=11&fst=1763823600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~105322304~105446120~115583767~115938465~115938469~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1798862098.1763825896&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=3&is_vtc=1&cid=CAQSfwDCSxrRzxNwiLaGRyjLuEqCwUh0PXoNQuNfE69Wjjegj9hXui52fWxJUON4G4OYx5bq14LZyZHQFFku8n7QNxWd5RHNv1N1rJ9yv9ZcWZLBaHM6yURBsI4tQCdjvfBZoCHk009g1okdUX_xm1u3pfLZO7dBLm3b3ARhVQ5t968&random=1777599601&rmt_tld=1&ipr=y
-2025-11-22 20:38:16 | DEBUG | [ШАГ 386] 📥 RESPONSE: ✅ 200 | https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=D3OFSBRC77UED4260FFG&lib=ttq
-2025-11-22 20:38:16 | DEBUG | [ШАГ 387] 📥 RESPONSE: ✅ 200 | https://ad.adriver.ru/cgi-bin/rle.cgi?sid=231450&bt=62&gid1=GA1.1.904037884.1763825884&loc=https%253A%252F%252Fplayerok.com%252Fprofile%252Fauth&rnd=490394&tail256=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&tuid=-5061668789
-2025-11-22 20:38:16 | DEBUG | [ШАГ 388] 📤 REQUEST: GET https://analytics.tiktok.com/i18n/pixel/static/main.MWYyNDJlNWM5MQ.js
-2025-11-22 20:38:16 | DEBUG | [ШАГ 389] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/watch/88068061?wmode=7&page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&site-info=%7B%22title%22%3A%22%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BF%D0%BB%D0%B5%D0%B9%D1%81%20%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D1%85%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BE%D0%B2%20%D0%B8%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20-%20Playerok%22%7D&uah=chu%0A%22Chromium%22%3Bv%3D%22141%22%2C%22Not%3FA_Brand%22%3Bv%3D%228%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A141.0.7390.37%0Achl%0A%22Chromium%22%3Bv%3D%22141.0.7390.37%22%2C%22Not%3FA_Brand%22%3Bv%3D%228.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A10.0&hittoken=1763825896_861ae4446db0fd266f68c6ffd8f0dbfd89a14c809be156e63339f414fe7b77ee&browser-info=pv%3A1%3Aar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A1%3Als%3A1714722626673%3Ahid%3A435997057%3Az%3A180%3Ai%3A20251122183816%3Aet%3A1763825896%3Ac%3A1%3Arn%3A382712071%3Arqn%3A1%3Au%3A1763825896316525892%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Afp%3A28328%3Awv%3A2%3Ads%3A0%2C0%2C152%2C6%2C3%2C0%2C%2C89%2C2%2C%2C%2C%2C27456%3Aco%3A0%3Ans%3A1763825855221%3Agi%3AR0ExLjEuOTA0MDM3ODg0LjE3NjM4MjU4ODQ%3D%3Aadb%3A2%3Arqnl%3A1%3Ast%3A1763825897%3At%3A%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&t=gdpr(14)mc(h-1)clc(0-0-0)rqnt(1)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)ti(1)
-2025-11-22 20:38:16 | DEBUG | [ШАГ 390] 📤 REQUEST: POST https://privacy-cs.mail.ru/fp/?id=MnGZ4iKPksBISfOZvx3wv
-2025-11-22 20:38:17 | DEBUG | [ШАГ 391] 📥 RESPONSE: ✅ 200 | https://privacy-cs.mail.ru/fp/?id=MnGZ4iKPksBISfOZvx3wv
-2025-11-22 20:38:17 | DEBUG | [ШАГ 392] 📥 RESPONSE: ✅ 200 | https://www.google.com/pagead/1p-user-list/16816174378/?random=1763825895505&cv=11&fst=1763823600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~105322304~105446120~115583767~115938465~115938469~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1798862098.1763825896&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=3&is_vtc=1&cid=CAQSfwDCSxrRzxNwiLaGRyjLuEqCwUh0PXoNQuNfE69Wjjegj9hXui52fWxJUON4G4OYx5bq14LZyZHQFFku8n7QNxWd5RHNv1N1rJ9yv9ZcWZLBaHM6yURBsI4tQCdjvfBZoCHk009g1okdUX_xm1u3pfLZO7dBLm3b3ARhVQ5t968&random=1777599601&rmt_tld=0&ipr=y
-2025-11-22 20:38:17 | DEBUG | [ШАГ 393] 📥 RESPONSE: ✅ 200 | https://www.google.com.tj/pagead/1p-user-list/16816174378/?random=1763825895505&cv=11&fst=1763823600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be5bi1v9207827460z89106807804za200zb9106807804zd9106807804xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~105322304~105446120~115583767~115938465~115938469~116184927~116184929~116217636~116217638&u_w=1920&u_h=1080&url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&ref=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&frm=0&tiba=%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%D0%BB%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20Playerok&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1798862098.1763825896&uaa=x86&uab=64&uafvl=Chromium%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=3&is_vtc=1&cid=CAQSfwDCSxrRzxNwiLaGRyjLuEqCwUh0PXoNQuNfE69Wjjegj9hXui52fWxJUON4G4OYx5bq14LZyZHQFFku8n7QNxWd5RHNv1N1rJ9yv9ZcWZLBaHM6yURBsI4tQCdjvfBZoCHk009g1okdUX_xm1u3pfLZO7dBLm3b3ARhVQ5t968&random=1777599601&rmt_tld=1&ipr=y
-2025-11-22 20:38:17 | DEBUG | [ШАГ 394] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/81fda2cd590451d0.js
-2025-11-22 20:38:17 | DEBUG | [ШАГ 395] 📥 RESPONSE: ✅ 200 | https://analytics.tiktok.com/i18n/pixel/static/main.MWYyNDJlNWM5MQ.js
-2025-11-22 20:38:17 | DEBUG | [ШАГ 396] 📤 REQUEST: GET https://analytics.tiktok.com/i18n/pixel/static/identify_c4432507.js
-2025-11-22 20:38:18 | DEBUG | [ШАГ 397] 📥 RESPONSE: ✅ 200 | https://analytics.tiktok.com/i18n/pixel/static/identify_c4432507.js
-2025-11-22 20:38:18 | WARNING | [ШАГ 398] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
+2025-11-23 11:08:34 | INFO | [ШАГ 88] 🧹 Закрытие соединения...
+2025-11-23 11:08:34 | INFO | [ШАГ 89] 💀 Завершение процесса Chrome...
+2025-11-23 15:10:23 | INFO | Пользователь 7217885105 открыл список аккаунтов
+2025-11-23 15:10:48 | INFO | 🚀 Начало новой сессии: USER_ID=7217885105, SESSION=add_account
+2025-11-23 15:10:49 | INFO | [ШАГ 1] 🔧 Инициализация Playwright...
+2025-11-23 15:10:59 | INFO | [ШАГ 2] 🚀 Запуск системного Chrome процесс...
+2025-11-23 15:10:59 | INFO | [ШАГ 3] ⏳ Ждем запуска Chrome (4 сек)...
+2025-11-23 15:11:03 | INFO | [ШАГ 4] 🔌 Подключение к localhost:9222...
+2025-11-23 15:11:05 | INFO | [ШАГ 5] 👂 Прослушивание консоли браузера активировано
+2025-11-23 15:11:05 | INFO | [ШАГ 6] ✅ Успешное подключение к Chrome!
+2025-11-23 15:11:05 | INFO | [ШАГ 7] ✅ Уже на нужной странице
+2025-11-23 15:11:06 | ERROR | [ШАГ 8] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:11:06 | ERROR | [ШАГ 9] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:11:06 | ERROR | [ШАГ 10] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:11:06 | ERROR | [ШАГ 11] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$item → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:11:06 | ERROR | [ШАГ 12] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$currentGameCategory → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:11:07 | ERROR | [ШАГ 13] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$phoneNumberInputValue → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:11:07 | ERROR | [ШАГ 14] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$confirmationPhoneNumber → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:11:07 | ERROR | [ШАГ 15] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$phoneNumber → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:11:07 | WARNING | [ШАГ 16] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
 Issue: The email format for your events does not match the format supported. This can impact Advanced Matching and your ad performance.
 Suggestion: Go to your source code and update the format of your shared emails. It should follow 'xxx@xxx.com' format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
-2025-11-22 20:38:18 | DEBUG | [ШАГ 399] 📤 REQUEST: POST https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6
-2025-11-22 20:38:18 | DEBUG | [ШАГ 400] 📤 REQUEST: POST https://analytics.tiktok.com/api/v2/pixel
-2025-11-22 20:38:18 | WARNING | [ШАГ 401] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
+2025-11-23 15:11:07 | WARNING | [ШАГ 17] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
 Issue: The email format for your events does not match the format supported. This can impact Advanced Matching and your ad performance.
 Suggestion: Go to your source code and update the format of your shared emails. It should follow 'xxx@xxx.com' format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
-2025-11-22 20:38:18 | WARNING | [ШАГ 402] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect phone number format
+2025-11-23 15:11:07 | WARNING | [ШАГ 18] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect phone number format
 Issue: The phone number format for your events doesn't follow the E.164 format. This can affect Advanced Matching and your ad performance.
 Suggestion: Go to your source code and update your shared phone numbers. It should follow the E.164 format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
-2025-11-22 20:38:18 | DEBUG | [ШАГ 403] 📤 REQUEST: POST https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6
-2025-11-22 20:38:18 | DEBUG | [ШАГ 404] 📤 REQUEST: POST https://analytics.tiktok.com/api/v2/pixel
-2025-11-22 20:38:18 | DEBUG | [ШАГ 405] 📤 REQUEST: POST https://privacy-cs.mail.ru/fp/?id=MnGZ4iKPksBISfOZvx3wv
-2025-11-22 20:38:18 | DEBUG | [ШАГ 406] 📥 RESPONSE: ✅ 200 | https://privacy-cs.mail.ru/fp/?id=MnGZ4iKPksBISfOZvx3wv
-2025-11-22 20:38:18 | DEBUG | [ШАГ 407] 📤 REQUEST: POST https://analytics.tiktok.com/api/v2/pixel/act
-2025-11-22 20:38:18 | DEBUG | [ШАГ 408] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/16aa2df3bbecb51b.js
-2025-11-22 20:38:18 | DEBUG | [ШАГ 409] 📥 RESPONSE: ✅ 200 | https://analytics.tiktok.com/api/v2/pixel
-2025-11-22 20:38:18 | DEBUG | [ШАГ 410] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/turbopack-e1a6009bc7c23795.js
-2025-11-22 20:38:18 | ERROR | [ШАГ 411] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:38:18 | ERROR | [ШАГ 412] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:38:18 | ERROR | [ШАГ 413] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$result → * → * → * → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:38:18 | ERROR | [ШАГ 414] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$item → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:38:18 | DEBUG | [ШАГ 415] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/75fa3faed7a35a67.js
-2025-11-22 20:38:18 | DEBUG | [ШАГ 416] 📥 RESPONSE: ✅ 200 | https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6
-2025-11-22 20:38:18 | DEBUG | [ШАГ 417] 📥 RESPONSE: ✅ 200 | https://analytics.tiktok.com/api/v2/pixel
-2025-11-22 20:38:18 | DEBUG | [ШАГ 418] 📥 RESPONSE: ✅ 200 | https://analytics.tiktok.com/api/v2/pixel/act
-2025-11-22 20:38:19 | DEBUG | [ШАГ 419] 📥 RESPONSE: ✅ 200 | https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6
-2025-11-22 20:38:19 | DEBUG | [ШАГ 420] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/fbb439afd365c7a5.js
-2025-11-22 20:38:19 | DEBUG | [ШАГ 421] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/cd167e893d547cf2.js
-2025-11-22 20:38:19 | DEBUG | [ШАГ 422] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/eaf873c299220554.js
-2025-11-22 20:38:28 | DEBUG | [ШАГ 423] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/53ccbc85df847137.js
-2025-11-22 20:38:28 | DEBUG | [ШАГ 424] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/a67cc95dfd4d4c57.js
-2025-11-22 20:38:29 | DEBUG | [ШАГ 425] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/11120ec0e1c071b3.js
-2025-11-22 20:38:30 | DEBUG | [ШАГ 426] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/49f6fbab1e70e7fc.js
-2025-11-22 20:38:30 | DEBUG | [ШАГ 427] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/turbopack-b9b6a6e00c225a85.js
-2025-11-22 20:38:30 | ERROR | [ШАГ 428] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$phoneNumberInputValue → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:38:30 | ERROR | [ШАГ 429] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$confirmationPhoneNumber → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:38:30 | ERROR | [ШАГ 430] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$phoneNumber → *': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
-2025-11-22 20:38:30 | DEBUG | [ШАГ 431] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2df0d93ab56eaa80.js
-2025-11-22 20:38:30 | DEBUG | [ШАГ 432] 📤 REQUEST: POST https://mc.yandex.ru/watch/88068061?page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&hittoken=1763825896_861ae4446db0fd266f68c6ffd8f0dbfd89a14c809be156e63339f414fe7b77ee&browser-info=nb%3A1%3Acl%3A921%3Aar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A1%3Als%3A1714722626673%3Ahid%3A435997057%3Az%3A180%3Ai%3A20251122183830%3Aet%3A1763825911%3Ac%3A1%3Arn%3A299988761%3Arqn%3A2%3Au%3A1763825896316525892%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Aeu%3A0%3Ans%3A1763825855221%3Agi%3AR0ExLjEuOTA0MDM3ODg0LjE3NjM4MjU4ODQ%3D%3Aadb%3A2%3App%3A3629563401%3Arqnl%3A1%3Ast%3A1763825911&t=gdpr(14)mc(h-1)clc(0-0-0)rqnt(2)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)oms(0)prs(1)w2s(6)fid(320)ti(0)&force-urlencoded=1
-2025-11-22 20:38:30 | DEBUG | [ШАГ 433] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/7e34918376d3ca49.js
-2025-11-22 20:38:30 | DEBUG | [ШАГ 434] 📥 RESPONSE: ✅ 200 | https://mc.yandex.ru/watch/88068061?page-url=https%3A%2F%2Fplayerok.com%2Fprofile%2Fauth&charset=utf-8&hittoken=1763825896_861ae4446db0fd266f68c6ffd8f0dbfd89a14c809be156e63339f414fe7b77ee&browser-info=nb%3A1%3Acl%3A921%3Aar%3A1%3Avf%3A7v5nyo5df7n26ry48m3ba3kga7xsv%3Afu%3A1%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2272%3Acn%3A1%3Adp%3A1%3Als%3A1714722626673%3Ahid%3A435997057%3Az%3A180%3Ai%3A20251122183830%3Aet%3A1763825911%3Ac%3A1%3Arn%3A299988761%3Arqn%3A2%3Au%3A1763825896316525892%3Aw%3A1905x1080%3As%3A1920x1080x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Aeu%3A0%3Ans%3A1763825855221%3Agi%3AR0ExLjEuOTA0MDM3ODg0LjE3NjM4MjU4ODQ%3D%3Aadb%3A2%3App%3A3629563401%3Arqnl%3A1%3Ast%3A1763825911&t=gdpr(14)mc(h-1)clc(0-0-0)rqnt(2)aw(1)rcm(0)ecs(0)cdl(na)eco(92865284)oms(0)prs(1)w2s(6)fid(320)ti(0)&force-urlencoded=1
-2025-11-22 20:38:31 | DEBUG | [ШАГ 435] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/b2d62f29e25e9934.js
-2025-11-22 20:38:31 | DEBUG | [ШАГ 436] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/f4ddf707939c43ca.js
-2025-11-22 20:38:32 | DEBUG | [ШАГ 437] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/ddee2ad779852e13.js
-2025-11-22 20:38:32 | DEBUG | [ШАГ 438] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/b22e88753498684f.js
-2025-11-22 20:38:32 | DEBUG | [ШАГ 439] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/4a2a593ffedf79f8.js
-2025-11-22 20:38:33 | DEBUG | [ШАГ 440] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/007439077464d03a.js
-2025-11-22 20:38:33 | DEBUG | [ШАГ 441] 📥 RESPONSE: ✅ 200 | https://playerok.com/_next/static/chunks/2f72363184d1c0d8.js
-2025-11-22 20:38:34 | ERROR | [ШАГ 442] 💥 ОШИБКА в navigate_to:
-2025-11-22 20:38:34 | ERROR | [ШАГ 443] Тип: TimeoutError
-2025-11-22 20:38:34 | ERROR | [ШАГ 444] Сообщение: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://playerok.com/profile/auth", waiting until "networkidle"
-
-2025-11-22 20:38:34 | ERROR | [ШАГ 445] Traceback:
+2025-11-23 15:11:10 | INFO | [ШАГ 19] ✍️ Имитация действий человека...
+2025-11-23 15:11:13 | DEBUG | [ШАГ 20] ⚪ КОНСОЛЬ БРАУЗЕРА: Download the Apollo DevTools for a better development experience: %s https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm
+2025-11-23 15:11:13 | INFO | [ШАГ 21] 📧 Email введен
+2025-11-23 15:11:16 | WARNING | [ШАГ 22] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect email format
+Issue: The email format for your events does not match the format supported. This can impact Advanced Matching and your ad performance.
+Suggestion: Go to your source code and update the format of your shared emails. It should follow 'xxx@xxx.com' format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
+2025-11-23 15:11:16 | WARNING | [ШАГ 23] 🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): [TikTok Pixel] - Incorrect phone number format
+Issue: The phone number format for your events doesn't follow the E.164 format. This can affect Advanced Matching and your ad performance.
+Suggestion: Go to your source code and update your shared phone numbers. It should follow the E.164 format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
+2025-11-23 15:11:16 | ERROR | [ШАГ 24] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:11:16 | ERROR | [ШАГ 25] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:11:16 | ERROR | [ШАГ 26] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:11:16 | ERROR | [ШАГ 27] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:11:16 | ERROR | [ШАГ 28] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:11:16 | ERROR | [ШАГ 29] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:11:16 | INFO | [ШАГ 30] 🖱️ Клик отправлен. Ждем появления поля кода...
+2025-11-23 15:11:59 | INFO | [ШАГ 31] 🔐 Ввод кода: 487283
+2025-11-23 15:11:59 | DEBUG | [ШАГ 32]   ✓ Цифра 1: 4
+2025-11-23 15:11:59 | DEBUG | [ШАГ 33]   ✓ Цифра 2: 8
+2025-11-23 15:12:00 | DEBUG | [ШАГ 34]   ✓ Цифра 3: 7
+2025-11-23 15:12:00 | DEBUG | [ШАГ 35]   ✓ Цифра 4: 2
+2025-11-23 15:12:00 | DEBUG | [ШАГ 36]   ✓ Цифра 5: 8
+2025-11-23 15:12:00 | DEBUG | [ШАГ 37]   ✓ Цифра 6: 3
+2025-11-23 15:12:00 | INFO | [ШАГ 38] ✅ Код введен
+2025-11-23 15:12:00 | INFO | [ШАГ 39] 💾 HTML сохранен: user7217885105_20251123_151048_38_code_entered.html
+2025-11-23 15:12:01 | ERROR | [ШАГ 40] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 41] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 42] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 43] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 44] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 45] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 46] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 47] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 48] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 49] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 50] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 51] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 52] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 53] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 54] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 55] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 56] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | ERROR | [ШАГ 57] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:01 | INFO | [ШАГ 58] 📸 Screenshot сохранен: user7217885105_20251123_151048_38_code_entered.png
+2025-11-23 15:12:01 | DEBUG | [ШАГ 59] 🔗 Текущий URL: https://playerok.com/profile/auth
+2025-11-23 15:12:01 | DEBUG | [ШАГ 60] ❌ НЕ НАЙДЕН | Email input: input[name='email']
+2025-11-23 15:12:01 | DEBUG | [ШАГ 61] ❌ НЕ НАЙДЕН | Submit button: button[type='submit']
+2025-11-23 15:12:01 | DEBUG | [ШАГ 62] ❌ НЕ НАЙДЕН | Code input: .react-code-input
+2025-11-23 15:12:01 | DEBUG | [ШАГ 63] ❌ НЕ НАЙДЕН | Error message: p.MuiTypography-root
+2025-11-23 15:12:01 | DEBUG | [ШАГ 64] ❌ НЕ НАЙДЕН | Alert message: .MuiAlert-message
+2025-11-23 15:12:01 | INFO | [ШАГ 65] ⏳ Ожидание входа...
+2025-11-23 15:12:02 | ERROR | [ШАГ 66] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): [store] unit '$store': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:12:02 | ERROR | [ШАГ 67] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:02 | ERROR | [ШАГ 68] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:02 | ERROR | [ШАГ 69] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:02 | ERROR | [ШАГ 70] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:02 | ERROR | [ШАГ 71] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:02 | ERROR | [ШАГ 72] 🔴 КОНСОЛЬ БРАУЗЕРА (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:12:04 | INFO | [ШАГ 73] 🔗 URL после ввода кода: https://playerok.com/profile/davlat97/products
+2025-11-23 15:12:04 | INFO | [ШАГ 74] 🎉 Вход выполнен успешно!
+2025-11-23 15:12:04 | INFO | [ШАГ 75] 💾 HTML сохранен: user7217885105_20251123_151048_74_login_success.html
+2025-11-23 15:12:05 | INFO | [ШАГ 76] 📸 Screenshot сохранен: user7217885105_20251123_151048_74_login_success.png
+2025-11-23 15:12:05 | DEBUG | [ШАГ 77] 🔗 Текущий URL: https://playerok.com/profile/davlat97/products
+2025-11-23 15:12:05 | DEBUG | [ШАГ 78] ❌ НЕ НАЙДЕН | Email input: input[name='email']
+2025-11-23 15:12:05 | DEBUG | [ШАГ 79] ❌ НЕ НАЙДЕН | Submit button: button[type='submit']
+2025-11-23 15:12:05 | DEBUG | [ШАГ 80] ❌ НЕ НАЙДЕН | Code input: .react-code-input
+2025-11-23 15:12:05 | DEBUG | [ШАГ 81] ✅ ВИДИМЫЙ | Error message: p.MuiTypography-root
+2025-11-23 15:12:05 | DEBUG | [ШАГ 82] ❌ НЕ НАЙДЕН | Alert message: .MuiAlert-message
+2025-11-23 15:12:10 | INFO | [ШАГ 83] 🔍 Поиск логина в профиле...
+2025-11-23 15:12:27 | ERROR | [ШАГ 84] 💥 ОШИБКА в save_code:
+2025-11-23 15:12:27 | ERROR | [ШАГ 85] Тип: AttributeError
+2025-11-23 15:12:27 | ERROR | [ШАГ 86] Сообщение: 'str' object has no attribute '__traceback__'
+2025-11-23 15:12:27 | ERROR | [ШАГ 87] Traceback:
 Traceback (most recent call last):
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\bot\utils\browser_manager.py", line 134, in navigate_to
-    response = await self.page.goto(url, timeout=timeout, wait_until='networkidle')
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\async_api\_generated.py", line 8992, in goto
-    await self._impl_obj.goto(
-        url=url, timeout=timeout, waitUntil=wait_until, referer=referer
-    )
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\_impl\_page.py", line 555, in goto
-    return await self._main_frame.goto(**locals_to_params(locals()))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\_impl\_frame.py", line 153, in goto
-    await self._channel.send(
-        "goto", self._navigation_timeout, locals_to_params(locals())
-    )
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
-    return await self._connection.wrap_api_call(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<3 lines>...
-    )
-    ^
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\venv\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://playerok.com/profile/auth", waiting until "networkidle"
+  File "C:\Users\Neka\Desktop\кворки\playerok_bot\bot\utils\playerok_profile.py", line 60, in get_username
+    self.debug.log_warning(f"⚠️ Логин извлечен из URL: {username}")
+    ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DebugLogger' object has no attribute 'log_warning'
 
+During handling of the above exception, another exception occurred:
 
-2025-11-22 20:38:34 | INFO | [ШАГ 446] 💾 HTML сохранен: user7217885105_20251122_203731_445_navigation_error.html
-2025-11-22 20:38:34 | INFO | [ШАГ 447] 📸 Screenshot сохранен: user7217885105_20251122_203731_445_navigation_error.png
-2025-11-22 20:38:34 | DEBUG | [ШАГ 448] 🔗 Текущий URL: https://playerok.com/profile/auth
-2025-11-22 20:38:34 | DEBUG | [ШАГ 449] ✅ ВИДИМЫЙ | Email input: input[name='email']
-2025-11-22 20:38:34 | DEBUG | [ШАГ 450] ✅ ВИДИМЫЙ | Submit button: button[type='submit']
-2025-11-22 20:38:34 | DEBUG | [ШАГ 451] ❌ НЕ НАЙДЕН | Code input: .react-code-input
-2025-11-22 20:38:34 | DEBUG | [ШАГ 452] ✅ ВИДИМЫЙ | Error message: p.MuiTypography-root
-2025-11-22 20:38:34 | DEBUG | [ШАГ 453] ❌ НЕ НАЙДЕН | Alert message: .MuiAlert-message
-2025-11-22 20:38:34 | ERROR | [ШАГ 454] 💥 ОШИБКА в process_email:
-2025-11-22 20:38:34 | ERROR | [ШАГ 455] Тип: Exception
-2025-11-22 20:38:34 | ERROR | [ШАГ 456] Сообщение: Не могу перейти на страницу Playerok
-2025-11-22 20:38:34 | ERROR | [ШАГ 457] Traceback:
 Traceback (most recent call last):
-  File "C:\Users\Neka\Desktop\кворки\playerok_bot\bot\handlers\account_mgmt.py", line 136, in process_email
-    raise Exception("Не могу перейти на страницу Playerok")
-Exception: Не могу перейти на страницу Playerok
+  File "C:\Users\Neka\Desktop\кворки\playerok_bot\bot\handlers\account_mgmt.py", line 209, in process_verification_code
+    success, username = await profile_reader.get_username()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Neka\Desktop\кворки\playerok_bot\bot\utils\playerok_profile.py", line 67, in get_username
+    self.debug.log_error(f"Ошибка при получении логина: {e}")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Neka\Desktop\кворки\playerok_bot\bot\utils\debug_logger.py", line 162, in log_error
+    error_details = "".join(traceback.format_exception(type(error), error, error.__traceback__))
+                                                                           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute '__traceback__'
 
-2025-11-22 20:38:34 | INFO | [ШАГ 458] 🧹 Очистка ресурсов...
-2025-11-22 20:38:35 | INFO | [ШАГ 459] ✅ Ресурсы очищены
-2025-11-22 20:38:35 | ERROR | Ошибка для пользователя 7217885105: Не могу перейти на страницу Playerok
-2025-11-22 21:27:00 | INFO | Пользователь 7217885105 открыл список аккаунтов
-2025-11-22 21:27:02 | INFO | Пользователь 849723470 открыл список аккаунтов
-2025-11-22 21:27:32 | INFO | Пользователь 7217885105 открыл список аккаунтов
-2025-11-22 21:27:35 | INFO | Пользователь 7217885105 начал процесс добавления аккаунта
+2025-11-23 15:12:27 | INFO | [ШАГ 88] 🧹 Закрытие соединения...
+2025-11-23 15:12:27 | INFO | [ШАГ 89] 💀 Завершение процесса Chrome...
+2025-11-23 15:18:42 | INFO | Пользователь 7217885105 открыл список аккаунтов
+2025-11-23 15:19:02 | INFO | 🚀 Начало новой сессии: USER_ID=7217885105, SESSION=add_account
+2025-11-23 15:19:03 | INFO | [ШАГ 1] 🔧 Инициализация Playwright...
+2025-11-23 15:19:04 | INFO | [ШАГ 2] 🚀 Запуск системного Chrome процесс...
+2025-11-23 15:19:04 | INFO | [ШАГ 3] ⏳ Ждем запуска Chrome (4 сек)...
+2025-11-23 15:19:08 | INFO | [ШАГ 4] 🔌 Подключение к localhost:9222...
+2025-11-23 15:19:11 | INFO | [ШАГ 5] 👂 Прослушивание консоли браузера активировано
+2025-11-23 15:19:11 | INFO | [ШАГ 6] ✅ Успешное подключение к Chrome!
+2025-11-23 15:19:11 | INFO | [ШАГ 7] ✅ Уже на нужной странице
+2025-11-23 15:19:16 | INFO | [ШАГ 8] ✍️ Имитация действий человека...
+2025-11-23 15:19:17 | DEBUG | [ШАГ 9] ⚪ КОНСОЛЬ: Download the Apollo DevTools for a better development experience: %s https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm
+2025-11-23 15:19:20 | INFO | [ШАГ 10] 📧 Email введен
+2025-11-23 15:19:23 | WARNING | [ШАГ 11] 🟡 КОНСОЛЬ (WARNING): [TikTok Pixel] - Incorrect email format
+Issue: The email format for your events does not match the format supported. This can impact Advanced Matching and your ad performance.
+Suggestion: Go to your source code and update the format of your shared emails. It should follow 'xxx@xxx.com' format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
+2025-11-23 15:19:23 | WARNING | [ШАГ 12] 🟡 КОНСОЛЬ (WARNING): [TikTok Pixel] - Incorrect phone number format
+Issue: The phone number format for your events doesn't follow the E.164 format. This can affect Advanced Matching and your ad performance.
+Suggestion: Go to your source code and update your shared phone numbers. It should follow the E.164 format. See https://ads.tiktok.com/marketing_api/docs?id=1739585700402178 for more information.
+2025-11-23 15:19:23 | ERROR | [ШАГ 13] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:23 | ERROR | [ШАГ 14] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:23 | ERROR | [ШАГ 15] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:23 | ERROR | [ШАГ 16] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:23 | ERROR | [ШАГ 17] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:23 | ERROR | [ШАГ 18] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:23 | INFO | [ШАГ 19] 🖱️ Клик отправлен. Ждем появления поля кода...
+2025-11-23 15:19:50 | INFO | [ШАГ 20] 🔐 Ввод кода: 832726
+2025-11-23 15:19:50 | DEBUG | [ШАГ 21]   ✓ Цифра 1: 8
+2025-11-23 15:19:51 | DEBUG | [ШАГ 22]   ✓ Цифра 2: 3
+2025-11-23 15:19:51 | DEBUG | [ШАГ 23]   ✓ Цифра 3: 2
+2025-11-23 15:19:51 | DEBUG | [ШАГ 24]   ✓ Цифра 4: 7
+2025-11-23 15:19:51 | DEBUG | [ШАГ 25]   ✓ Цифра 5: 2
+2025-11-23 15:19:52 | DEBUG | [ШАГ 26]   ✓ Цифра 6: 6
+2025-11-23 15:19:52 | INFO | [ШАГ 27] ✅ Код введен
+2025-11-23 15:19:52 | INFO | [ШАГ 28] 💾 HTML сохранен: user7217885105_20251123_151902_27_code_entered.html
+2025-11-23 15:19:52 | ERROR | [ШАГ 29] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 30] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 31] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 32] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 33] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 34] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 35] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 36] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 37] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 38] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 39] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 40] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 41] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 42] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 43] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 44] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 45] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 46] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 47] 🔴 КОНСОЛЬ (ERROR): [store] unit '$store': undefined is used to skip updates. To allow undefined as a value provide explicit { skipVoid: false } option
+2025-11-23 15:19:52 | ERROR | [ШАГ 48] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 49] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 50] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 51] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 52] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:52 | ERROR | [ШАГ 53] 🔴 КОНСОЛЬ (ERROR):  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback.
+2025-11-23 15:19:53 | INFO | [ШАГ 54] 📸 Screenshot сохранен: user7217885105_20251123_151902_27_code_entered.png
+2025-11-23 15:19:53 | DEBUG | [ШАГ 55] 🔗 Текущий URL: https://playerok.com/profile/davlat97/products
+2025-11-23 15:19:53 | DEBUG | [ШАГ 56] ❌ НЕ НАЙДЕН | Email input: input[name='email']
+2025-11-23 15:19:53 | DEBUG | [ШАГ 57] ❌ НЕ НАЙДЕН | Submit button: button[type='submit']
+2025-11-23 15:19:53 | DEBUG | [ШАГ 58] ❌ НЕ НАЙДЕН | Code input: .react-code-input
+2025-11-23 15:19:53 | DEBUG | [ШАГ 59] ✅ ВИДИМЫЙ | Error message: p.MuiTypography-root
+2025-11-23 15:19:53 | DEBUG | [ШАГ 60] ❌ НЕ НАЙДЕН | Alert message: .MuiAlert-message
+2025-11-23 15:19:53 | INFO | [ШАГ 61] ⏳ Ожидание входа...
+2025-11-23 15:19:56 | INFO | [ШАГ 62] 🔗 URL после ввода кода: https://playerok.com/profile/davlat97/products
+2025-11-23 15:19:56 | INFO | [ШАГ 63] 🎉 Вход выполнен успешно!
+2025-11-23 15:19:56 | INFO | [ШАГ 64] 💾 HTML сохранен: user7217885105_20251123_151902_63_login_success.html
+2025-11-23 15:19:56 | INFO | [ШАГ 65] 📸 Screenshot сохранен: user7217885105_20251123_151902_63_login_success.png
+2025-11-23 15:19:56 | DEBUG | [ШАГ 66] 🔗 Текущий URL: https://playerok.com/profile/davlat97/products
+2025-11-23 15:19:56 | DEBUG | [ШАГ 67] ❌ НЕ НАЙДЕН | Email input: input[name='email']
+2025-11-23 15:19:56 | DEBUG | [ШАГ 68] ❌ НЕ НАЙДЕН | Submit button: button[type='submit']
+2025-11-23 15:19:56 | DEBUG | [ШАГ 69] ❌ НЕ НАЙДЕН | Code input: .react-code-input
+2025-11-23 15:19:56 | DEBUG | [ШАГ 70] ✅ ВИДИМЫЙ | Error message: p.MuiTypography-root
+2025-11-23 15:19:56 | DEBUG | [ШАГ 71] ❌ НЕ НАЙДЕН | Alert message: .MuiAlert-message
+2025-11-23 15:20:02 | INFO | [ШАГ 72] 🔍 Поиск логина в профиле...
+2025-11-23 15:20:19 | WARNING | [ШАГ 73] ⚠️ Логин извлечен из URL: davlat97
+2025-11-23 15:20:19 | INFO | Аккаунт davlat97 сохранен для пользователя 7217885105
+2025-11-23 15:20:19 | INFO | [ШАГ 74] 🧹 Закрытие соединения...
+2025-11-23 15:20:19 | INFO | [ШАГ 75] 💀 Завершение процесса Chrome...
+2025-11-23 15:21:19 | INFO | Пользователь 7217885105 открыл список аккаунтов
+2025-11-23 15:45:11 | INFO | Пользователь 7217885105 открыл список аккаунтов
+2025-11-23 16:00:32 | INFO | Пользователь 7217885105 открыл список аккаунтов

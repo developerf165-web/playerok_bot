@@ -8,6 +8,7 @@ from pathlib import Path
 from datetime import datetime
 from typing import Optional
 from playwright.async_api import Page
+import traceback
 
 # Создание папок для логов
 LOGS_DIR = Path("bot/logs")
@@ -22,23 +23,22 @@ for directory in [LOGS_DIR, SCREENSHOTS_DIR, HTML_DIR]:
 logger = logging.getLogger("PlayerokDebug")
 logger.setLevel(logging.DEBUG)
 
-# Форматтер для логов
+# Форматтер
 formatter = logging.Formatter(
     '%(asctime)s | %(levelname)s | %(message)s',
     datefmt='%Y-%m-%d %H:%M:%S'
 )
 
-# Handler для файла
+# File handler
 file_handler = logging.FileHandler(LOGS_DIR / "debug.log", encoding='utf-8')
 file_handler.setLevel(logging.DEBUG)
 file_handler.setFormatter(formatter)
 
-# Handler для консоли (терминала)
+# Console handler
 console_handler = logging.StreamHandler()
 console_handler.setLevel(logging.INFO)
 console_handler.setFormatter(formatter)
 
-# Добавление handlers
 logger.addHandler(file_handler)
 logger.addHandler(console_handler)
 
@@ -67,46 +67,57 @@ class DebugLogger:
             logger.debug(log_msg)
         else:
             logger.info(log_msg)
-    
+
+    # ✔ ДОБАВЛЕННАЯ ФУНКЦИЯ (исправляет ошибку №1)
+    def log_warning(self, message: str):
+        self.log_step(message, level="warning")
+
+    # ✔ ОБНОВЛЁННАЯ ФУНКЦИЯ log_error (исправляет ошибку №2)
+    def log_error(self, error, context: str = ""):
+        """Логирование исключений — безопасно даже если error = str"""
+
+        if isinstance(error, Exception):
+            # Настоящая ошибка Python — выводим traceback
+            error_details = "".join(
+                traceback.format_exception(type(error), error, error.__traceback__)
+            )
+        else:
+            # Просто строка — без traceback
+            error_details = str(error)
+
+        if context:
+            self.log_step(f"💥 ОШИБКА в {context}:", level="error")
+
+        self.log_step(f"Сообщение: {error_details}", level="error")
+
     async def save_page_state(self, page: Page, description: str = "state"):
-        """
-        Полное сохранение состояния страницы:
-        - HTML
-        - Screenshot
-        - URL
-        - Консоль браузера
-        """
         try:
-            # Имя файла с timestamp
             filename_base = f"user{self.user_id}_{self.timestamp}_{self.step_counter}_{description}"
             
-            # 1. Сохранение HTML
+            # HTML
             html_content = await page.content()
             html_file = HTML_DIR / f"{filename_base}.html"
             html_file.write_text(html_content, encoding='utf-8')
             self.log_step(f"💾 HTML сохранен: {html_file.name}")
             
-            # 2. Снятие screenshot
+            # Screenshot
             screenshot_file = SCREENSHOTS_DIR / f"{filename_base}.png"
             await page.screenshot(path=str(screenshot_file), full_page=True)
             self.log_step(f"📸 Screenshot сохранен: {screenshot_file.name}")
             
-            # 3. Запись URL
-            current_url = page.url
-            self.log_step(f"🔗 Текущий URL: {current_url}", level="debug")
+            # URL
+            self.log_step(f"🔗 Текущий URL: {page.url}", level="debug")
             
-            # 4. Проверка важных элементов
             await self._check_important_elements(page)
             
             return html_file, screenshot_file
             
         except Exception as e:
-            self.log_step(f"❌ Ошибка при сохранении state: {e}", level="error")
+            self.log_error(e, context="save_page_state")
             return None, None
-    
+
     async def _check_important_elements(self, page: Page):
-        """Проверка наличия важных элементов на странице"""
-        elements_to_check = {
+        elements = {
             "input[name='email']": "Email input",
             "button[type='submit']": "Submit button",
             ".react-code-input": "Code input",
@@ -114,64 +125,40 @@ class DebugLogger:
             ".MuiAlert-message": "Alert message"
         }
         
-        for selector, name in elements_to_check.items():
+        for selector, name in elements.items():
             try:
                 element = await page.query_selector(selector)
                 if element:
-                    is_visible = await element.is_visible()
-                    status = "✅ ВИДИМЫЙ" if is_visible else "⚠️ СКРЫТЫЙ"
+                    visible = await element.is_visible()
+                    status = "✅ ВИДИМЫЙ" if visible else "⚠️ СКРЫТЫЙ"
                     self.log_step(f"{status} | {name}: {selector}", level="debug")
                 else:
                     self.log_step(f"❌ НЕ НАЙДЕН | {name}: {selector}", level="debug")
             except Exception as e:
-                self.log_step(f"⚠️ Ошибка при проверке {name}: {e}", level="debug")
+                self.log_step(f"⚠️ Ошибка проверки {name}: {e}", level="debug")
     
     async def log_console_messages(self, page: Page):
-        """Прослушивание сообщений консоли браузера"""
-        def handle_console(msg):
-            console_type = msg.type
-            console_text = msg.text
-            
-            if console_type == "error":
-                self.log_step(f"🔴 КОНСОЛЬ БРАУЗЕРА (ERROR): {console_text}", level="error")
-            elif console_type == "warning":
-                self.log_step(f"🟡 КОНСОЛЬ БРАУЗЕРА (WARNING): {console_text}", level="warning")
+        def handler(msg):
+            if msg.type == "error":
+                self.log_step(f"🔴 КОНСОЛЬ (ERROR): {msg.text}", level="error")
+            elif msg.type == "warning":
+                self.log_step(f"🟡 КОНСОЛЬ (WARNING): {msg.text}", level="warning")
             else:
-                self.log_step(f"⚪ КОНСОЛЬ БРАУЗЕРА: {console_text}", level="debug")
+                self.log_step(f"⚪ КОНСОЛЬ: {msg.text}", level="debug")
         
-        page.on("console", handle_console)
+        page.on("console", handler)
         self.log_step("👂 Прослушивание консоли браузера активировано")
-    
+
     async def log_network_requests(self, page: Page):
-        """Запись всех сетевых запросов"""
-        def handle_request(request):
-            self.log_step(f"📤 REQUEST: {request.method} {request.url}", level="debug")
-        
-        def handle_response(response):
-            status = response.status
-            status_emoji = "✅" if 200 <= status < 300 else "❌"
-            self.log_step(f"📥 RESPONSE: {status_emoji} {status} | {response.url}", level="debug")
-        
-        page.on("request", handle_request)
-        page.on("response", handle_response)
+        page.on("request", lambda r: self.log_step(f"📤 REQUEST: {r.method} {r.url}", level="debug"))
+        page.on("response", lambda r: self.log_step(f"📥 RESPONSE {r.status}: {r.url}", level="debug"))
         self.log_step("🌐 Запись сетевых запросов активирована")
-    
-    def log_error(self, error: Exception, context: str = ""):
-        """Полная запись ошибки"""
-        import traceback
-        error_details = "".join(traceback.format_exception(type(error), error, error.__traceback__))
-        
-        self.log_step(f"💥 ОШИБКА в {context}:", level="error")
-        self.log_step(f"Тип: {type(error).__name__}", level="error")
-        self.log_step(f"Сообщение: {str(error)}", level="error")
-        self.log_step(f"Traceback:\n{error_details}", level="error")
-    
+
     def close(self):
-        """Завершение сессии"""
         logger.info(f"🏁 Завершение сессии: USER_ID={self.user_id}, Всего шагов: {self.step_counter}\n")
 
 
-# Короткие функции для удобного использования
+# Короткие функции
 def log_info(message: str):
     logger.info(message)
 

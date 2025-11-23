@@ -81,10 +81,14 @@ class PlayerokAuthenticator:
             await submit_button.click()
             
             # 8. КРИТИЧНО: Увеличенное ожидание ответа от сервера
-            self.debug.log_step("⏳ Ожидание ответа от сервера (7 секунд)...")
-            await asyncio.sleep(7)  # Было 2, теперь 7!
+            self.debug.log_step("⏳ Ожидание ответа от сервера (10 секунд)...")
+            await asyncio.sleep(10)  # Увеличено до 10 секунд
             
-            # 9. Сохранение state после клика
+            # 9. Проверка наличия GraphQL запросов
+            self.debug.log_step("🔍 Проверка GraphQL запросов...")
+            await self._wait_for_graphql_response(timeout=5000)
+            
+            # 10. Сохранение state после клика
             await self.debug.save_page_state(self.page, "after_submit_click")
             
             # 10. КРИТИЧЕСКАЯ ПРОВЕРКА: Смотрим сетевые запросы на 403
@@ -205,6 +209,33 @@ class PlayerokAuthenticator:
             
         except Exception as e:
             self.debug.log_step(f"❌ Поля для кода не появились: {e}", level="warning")
+            return False
+    
+    async def _wait_for_graphql_response(self, timeout: int = 5000) -> bool:
+        """
+        Ожидание ответа GraphQL от сервера
+        Проверяет успешность отправки email
+        
+        Returns:
+            True если запрос успешен
+        """
+        try:
+            self.debug.log_step("⏳ Ожидание GraphQL ответа...")
+            
+            # Ждем появления либо полей кода, либо сообщения об ошибке
+            await asyncio.sleep(2)
+            
+            # Проверка на 403 ошибку в консоли
+            has_error, error_msg = await self._check_for_errors()
+            
+            if has_error:
+                self.debug.log_step(f"❌ GraphQL вернул ошибку: {error_msg}", level="error")
+                return False
+            
+            return True
+            
+        except Exception as e:
+            self.debug.log_step(f"Ошибка при ожидании GraphQL: {e}", level="debug")
             return False
     
     async def enter_verification_code(self, code: str) -> Tuple[bool, Optional[str]]:

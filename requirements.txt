@@ -5,3 +5,4 @@ sqlalchemy
 playwright
 alembic
 cryptography
+playwright-stealth

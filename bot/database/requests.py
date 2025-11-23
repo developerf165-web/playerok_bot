@@ -1,46 +1,10 @@
-from sqlalchemy import select
+from sqlalchemy import select, delete
 from sqlalchemy.ext.asyncio import AsyncSession
 from bot.database.models import Account
 from bot.utils.security import encrypt_data
 from bot.database.models import Order
 from bot.database.models import AutoItem, AutoKey
 
-# Функсия барои илова кардани аккаунт
-async def add_account(session: AsyncSession, name: str, cookie: str):
-    encrypted_cookie = encrypt_data(cookie) # Аввал шифр мекунем
-    
-    new_account = Account(
-        name=name,
-        cookie_data=encrypted_cookie,
-        is_active=True
-    )
-    session.add(new_account)
-    await session.commit()
-
-# Функсия барои гирифтани рӯйхати аккаунтҳо
-async def get_accounts(session: AsyncSession):
-    result = await session.execute(select(Account))
-    return result.scalars().all()
-
-from bot.database.models import Proxy, User
-from sqlalchemy import delete
-
-# --- PROXY REQUESTS ---
-
-async def add_proxy(session: AsyncSession, proxy_string: str):
-    """
-    Сабти прокси нав.
-    Формат: ip:port:login:pass ё ip:port
-    """
-    # Соддагардонӣ: Мо проксиро ҳамчун як сатр мегирем
-    new_proxy = Proxy(ip_port=proxy_string, is_active=True)
-    session.add(new_proxy)
-    await session.commit()
-
-async def get_proxies(session: AsyncSession):
-    """Гирифтани ҳамаи проксиҳо"""
-    result = await session.execute(select(Proxy))
-    return result.scalars().all()
 
 async def delete_proxy(session: AsyncSession, proxy_id: int):
     """Нест кардани прокси"""
@@ -71,44 +35,6 @@ async def update_account_settings(session: AsyncSession, account_id: int, auto_r
             account.welcome_text = text
         await session.commit()
 
-
-# --- ORDER REQUESTS ---
-
-async def add_order(session: AsyncSession, account_id: int, site_id: str, title: str, price: str, buyer: str):
-    """
-    Сабти закази нав дар база.
-    Агар заказ аллакай бошад, ҳеҷ кор намекунад (барои такрор нашудан).
-    """
-    # Санҷиш: оё ин заказ аллакай ҳаст?
-    existing = await session.execute(select(Order).where(Order.order_id_site == site_id))
-    if existing.scalar_one_or_none():
-        return False # Заказ аллакай ҳаст
-
-    new_order = Order(
-        account_id=account_id,
-        order_id_site=site_id,
-        title=title,
-        price=price,
-        buyer_name=buyer,
-        status="new"
-    )
-    session.add(new_order)
-    await session.commit()
-    return True
-
-async def get_orders(session: AsyncSession, limit: int = 10):
-    """Гирифтани рӯйхати заказҳои охирин"""
-    result = await session.execute(
-        select(Order).order_by(Order.created_at.desc()).limit(limit)
-    )
-    return result.scalars().all()
-
-
-async def add_auto_item(session: AsyncSession, name: str, trigger: str):
-    """Иловаи категорияи нав"""
-    new_item = AutoItem(name=name, trigger_word=trigger)
-    session.add(new_item)
-    await session.commit()
 
 async def add_key(session: AsyncSession, item_id: int, data: str):
     """Иловаи код ба склад"""
@@ -156,3 +82,208 @@ async def fetch_valid_key(session: AsyncSession, order_title: str):
         return key.data # Матни кодро бармегардонем
     
     return None # Мол тамом шудааст
+
+
+
+"""
+Функции для работы с базой данных
+"""
+from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession
+from bot.database.models import Account, User, Proxy, Order, AutoItem, AutoKey
+from bot.utils.encryption import encrypt_data, decrypt_data
+
+
+# ════════════════════════════════════════════════════════════
+#                    РАБОТА С ПОЛЬЗОВАТЕЛЯМИ
+# ════════════════════════════════════════════════════════════
+
+async def add_user(session: AsyncSession, telegram_id: int, username: str = None):
+    """Добавление пользователя"""
+    new_user = User(telegram_id=telegram_id, username=username)
+    session.add(new_user)
+    await session.commit()
+    return new_user
+
+
+async def get_user(session: AsyncSession, telegram_id: int):
+    """Получение данных пользователя"""
+    result = await session.execute(
+        select(User).where(User.telegram_id == telegram_id)
+    )
+    return result.scalar_one_or_none()
+
+
+# ════════════════════════════════════════════════════════════
+#                    РАБОТА С АККАУНТАМИ
+# ════════════════════════════════════════════════════════════
+
+async def add_account(session: AsyncSession, user_id: int, name: str, cookie: str):
+    """
+    Добавление нового аккаунта
+    
+    Args:
+        user_id: ID пользователя Telegram
+        name: Название аккаунта (логин с сайта)
+        cookie: JSON с cookies
+    """
+    encrypted_cookie = encrypt_data(cookie)
+    
+    new_account = Account(
+        user_id=user_id,
+        name=name,
+        cookie_data=encrypted_cookie,
+        is_active=True
+    )
+    session.add(new_account)
+    await session.commit()
+    return new_account
+
+
+async def get_accounts(session: AsyncSession, user_id: int = None):
+    """Получение списка аккаунтов"""
+    query = select(Account)
+    if user_id:
+        query = query.where(Account.user_id == user_id)
+    
+    result = await session.execute(query)
+    return result.scalars().all()
+
+
+async def get_account_by_id(session: AsyncSession, account_id: int):
+    """Получение аккаунта по ID"""
+    result = await session.execute(
+        select(Account).where(Account.id == account_id)
+    )
+    return result.scalar_one_or_none()
+
+
+async def update_account_status(session: AsyncSession, account_id: int, is_active: bool):
+    """Изменение статуса аккаунта"""
+    account = await get_account_by_id(session, account_id)
+    if account:
+        account.is_active = is_active
+        await session.commit()
+
+
+# ════════════════════════════════════════════════════════════
+#                    РАБОТА С ЗАКАЗАМИ
+# ════════════════════════════════════════════════════════════
+
+async def add_order(session: AsyncSession, account_id: int, order_id_site: str, 
+                   title: str, price: str, buyer_name: str):
+    """Добавление заказа"""
+    new_order = Order(
+        account_id=account_id,
+        order_id_site=order_id_site,
+        title=title,
+        price=price,
+        buyer_name=buyer_name,
+        status="new"
+    )
+    session.add(new_order)
+    await session.commit()
+    return new_order
+
+
+async def get_orders(session: AsyncSession, account_id: int = None, status: str = None):
+    """Получение списка заказов"""
+    query = select(Order)
+    
+    if account_id:
+        query = query.where(Order.account_id == account_id)
+    if status:
+        query = query.where(Order.status == status)
+    
+    result = await session.execute(query)
+    return result.scalars().all()
+
+
+async def update_order_status(session: AsyncSession, order_id: int, status: str):
+    """Обновление статуса заказа"""
+    result = await session.execute(
+        select(Order).where(Order.id == order_id)
+    )
+    order = result.scalar_one_or_none()
+    
+    if order:
+        order.status = status
+        await session.commit()
+        return order
+    return None
+
+
+# ════════════════════════════════════════════════════════════
+#                    РАБОТА С ПРОКСИ
+# ════════════════════════════════════════════════════════════
+
+async def add_proxy(session: AsyncSession, ip_port: str, auth: str = None):
+    """Добавление прокси"""
+    new_proxy = Proxy(
+        ip_port=ip_port,
+        auth=auth,
+        is_active=True
+    )
+    session.add(new_proxy)
+    await session.commit()
+    return new_proxy
+
+
+async def get_proxies(session: AsyncSession, is_active: bool = None):
+    """Получение списка прокси"""
+    query = select(Proxy)
+    if is_active is not None:
+        query = query.where(Proxy.is_active == is_active)
+    
+    result = await session.execute(query)
+    return result.scalars().all()
+
+
+# ════════════════════════════════════════════════════════════
+#                    РАБОТА С АВТО-ТОВАРАМИ
+# ════════════════════════════════════════════════════════════
+
+async def add_auto_item(session: AsyncSession, trigger_word: str, name: str):
+    """Добавление авто-товара"""
+    new_item = AutoItem(
+        trigger_word=trigger_word.lower(),
+        name=name
+    )
+    session.add(new_item)
+    await session.commit()
+    return new_item
+
+
+async def get_auto_items(session: AsyncSession):
+    """Получение списка авто-товаров"""
+    result = await session.execute(select(AutoItem))
+    return result.scalars().all()
+
+
+async def add_auto_key(session: AsyncSession, item_id: int, data: str):
+    """Добавление ключа к авто-товару"""
+    new_key = AutoKey(
+        item_id=item_id,
+        data=data,
+        is_used=False
+    )
+    session.add(new_key)
+    await session.commit()
+    return new_key
+
+
+async def get_unused_key(session: AsyncSession, item_id: int):
+    """Получение неиспользованного ключа"""
+    result = await session.execute(
+        select(AutoKey)
+        .where(AutoKey.item_id == item_id)
+        .where(AutoKey.is_used == False)
+        .limit(1)
+    )
+    key = result.scalar_one_or_none()
+    
+    if key:
+        key.is_used = True
+        await session.commit()
+    
+    return key

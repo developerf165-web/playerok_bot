@@ -1,0 +1,37 @@
+2025/11/23-15:19:07.352 3df0 Reusing MANIFEST C:\Users\Neka\Desktop\кворки\playerok_bot\bot\browser_profiles\7217885105\Default\IndexedDB\https_playerok.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/11/23-15:19:07.353 3df0 Recovering log #50
+2025/11/23-15:19:07.354 3df0 Reusing old log C:\Users\Neka\Desktop\кворки\playerok_bot\bot\browser_profiles\7217885105\Default\IndexedDB\https_playerok.com_0.indexeddb.leveldb/000050.log 
+2025/11/23-15:19:07.354 3df0 Delete type=2 #49
+2025/11/23-15:19:08.084 a74 Level-0 table #55: started
+2025/11/23-15:19:08.093 a74 Level-0 table #55: 639 bytes OK
+2025/11/23-15:19:08.096 a74 Delete type=0 #50
+2025/11/23-15:19:08.098 2d00 Manual compaction at level-0 from '\x00\x19\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1a\x00\x00\x00' @ 0 : 0; will stop at '\x00\x19\x00\x00\x05' @ 626 : 1
+2025/11/23-15:19:08.099 2d00 Compacting 1@0 + 1@1 files
+2025/11/23-15:19:08.102 2d00 Generated table #56@0: 120 keys, 2048 bytes
+2025/11/23-15:19:08.103 2d00 Compacted 1@0 + 1@1 files => 2048 bytes
+2025/11/23-15:19:08.104 2d00 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/11/23-15:19:08.105 2d00 Delete type=2 #55
+2025/11/23-15:19:08.105 a74 Manual compaction at level-0 from '\x00\x19\x00\x00\x05' @ 626 : 1 .. '\x00\x1a\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/23-15:19:08.163 3df0 Level-0 table #58: started
+2025/11/23-15:19:08.167 3df0 Level-0 table #58: 663 bytes OK
+2025/11/23-15:19:08.169 3df0 Delete type=2 #52
+2025/11/23-15:19:08.170 3df0 Delete type=0 #54
+2025/11/23-15:19:08.171 3df0 Manual compaction at level-0 from '\x00\x1a\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1b\x00\x00\x00' @ 0 : 0; will stop at '\x00\x1a\x00\x00\x05' @ 643 : 1
+2025/11/23-15:19:08.171 3df0 Compacting 1@0 + 1@1 files
+2025/11/23-15:19:08.406 3df0 Generated table #59@0: 120 keys, 2040 bytes
+2025/11/23-15:19:08.406 3df0 Compacted 1@0 + 1@1 files => 2040 bytes
+2025/11/23-15:19:08.407 3df0 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/11/23-15:19:08.408 3df0 Delete type=2 #58
+2025/11/23-15:19:08.408 3df0 Manual compaction at level-0 from '\x00\x1a\x00\x00\x05' @ 643 : 1 .. '\x00\x1b\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/23-15:19:53.204 a74 Manual compaction at level-0 from '\x00\x1b\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1c\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/23-15:19:53.229 3df0 Level-0 table #61: started
+2025/11/23-15:19:53.235 3df0 Level-0 table #61: 856 bytes OK
+2025/11/23-15:19:53.237 3df0 Delete type=2 #56
+2025/11/23-15:19:53.237 3df0 Delete type=0 #57
+2025/11/23-15:19:53.239 3df0 Manual compaction at level-0 from '\x00\x1c\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1d\x00\x00\x00' @ 0 : 0; will stop at '\x00\x1c\x00\x00\x05' @ 681 : 1
+2025/11/23-15:19:53.240 3df0 Compacting 1@0 + 1@1 files
+2025/11/23-15:19:53.243 3df0 Generated table #62@0: 120 keys, 2043 bytes
+2025/11/23-15:19:53.243 3df0 Compacted 1@0 + 1@1 files => 2043 bytes
+2025/11/23-15:19:53.244 3df0 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/11/23-15:19:53.245 3df0 Delete type=2 #61
+2025/11/23-15:19:53.247 3df0 Manual compaction at level-0 from '\x00\x1c\x00\x00\x05' @ 681 : 1 .. '\x00\x1d\x00\x00\x00' @ 0 : 0; will stop at (end)
