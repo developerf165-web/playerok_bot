@@ -27,3 +27,21 @@ Thumbs.db
 *.tmp
 *.swp
 *.bak
+
+
+# Environment variables (ВАЖНО!)
+.env
+
+# PyCharm
+.idea/
+
+# Test files
+test_*.py
+*_test.py
+htmls/
+
+# Playwright
+.playwright/
+
+# Artifacts (Gemini)
+.gemini/
