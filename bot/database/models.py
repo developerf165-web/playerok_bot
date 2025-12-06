@@ -1,4 +1,4 @@
-from sqlalchemy import BigInteger, String, ForeignKey, Text, Boolean, DateTime
+from sqlalchemy import BigInteger, String, ForeignKey, Text, Boolean, DateTime, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.sql import func
 from bot.database.engine import Base
@@ -52,6 +52,11 @@ class Account(Base):
 
     # Робита бо заказҳо
     orders = relationship("Order", back_populates="account")
+    
+    # 🔥 UNIQUE: Як Telegram + Як Логин = Фақат 1 маротиба!
+    __table_args__ = (
+        UniqueConstraint('user_id', 'name', name='unique_user_account'),
+    )
 
 
 # ----------------------------

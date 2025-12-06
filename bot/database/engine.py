@@ -8,13 +8,9 @@ class Base(DeclarativeBase):
     pass
 
 # ---------------------------
-#  ONLY POSTGRES URL !!!
+#  DATABASE ENGINE
 # ---------------------------
-
-DB_URL = os.getenv(
-    "DB_LITE",
-    "postgresql+asyncpg://postgres:9721@localhost/playerok_db"
-)
+from config.settings import DB_URL
 
 engine = create_async_engine(
     DB_URL,

@@ -2,27 +2,42 @@ from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
 from aiogram.utils.keyboard import ReplyKeyboardBuilder
 
 def get_main_menu():
+    """
+    Главное меню бота
+    
+    Структура кнопок:
+    Ряд 1: Профиль, Заказы
+    Ряд 2: Аккаунты, Чаты
+    Ряд 3: Прокси, Статистика
+    Ряд 4: Склад, Настройки
+    Ряд 5: Справка, Поддержка
+    """
     builder = ReplyKeyboardBuilder()
     
-    # Қатори 1
+    # Ряд 1 - Основная информация
     builder.add(KeyboardButton(text="👤 Профиль"))
     builder.add(KeyboardButton(text="📦 Заказы"))
     
-    # Қатори 2
+    # Ряд 2 - Управление аккаунтами и чатами
     builder.add(KeyboardButton(text="🔑 Мои аккаунты"))
     builder.add(KeyboardButton(text="💬 Чаты"))
     
-    # Қатори 3
+    # Ряд 3 - Прокси и статистика
     builder.add(KeyboardButton(text="🌐 Мои прокси"))
     builder.add(KeyboardButton(text="📊 Статистика"))
     
-    # Қатори 4
+    # Ряд 4 - Склад и настройки
+    builder.add(KeyboardButton(text="📦 Склад"))
     builder.add(KeyboardButton(text="⚙️ Настройки"))
+    
+    # Ряд 5 - Помощь и поддержка
+    builder.add(KeyboardButton(text="ℹ️ Справка"))
+    builder.add(KeyboardButton(text="📞 Поддержка"))
 
-    # Танзими ҷойгиршавӣ (2 тугма дар як қатор, охирин 1-то)
-    builder.adjust(2, 2, 2, 1)
+    # Настройка расположения (по 2 кнопки в ряд)
+    builder.adjust(2, 2, 2, 2, 2)
     
     return builder.as_markup(
         resize_keyboard=True, 
-        input_field_placeholder="Менюи асосӣ"
+        input_field_placeholder="Выберите действие..."
     )

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# Logs
+bot/logs/
+*.log
+
+# Browser profiles / saved data
+bot/browser_profiles/
+bot/saved_cookies.json
+
+# Alembic pyc
+alembic/versions/__pycache__/
+
+# VSCode
+.vscode/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.bak

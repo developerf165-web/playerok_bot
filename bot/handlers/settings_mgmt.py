@@ -100,3 +100,26 @@ async def save_text(message: Message, state: FSMContext, session: AsyncSession):
     await update_account_settings(session, acc_id, text=new_text)
     await message.answer("✅ Текст успешно обновлён!")
     await state.clear()
+
+# ═══════════════════════════════════════════════════════════════════
+#                       ВОЗВРАТ К МЕНЮ НАСТРОЕК
+# ═══════════════════════════════════════════════════════════════════
+
+@router.callback_query(F.data == "back_to_settings")
+async def back_to_settings(callback: CallbackQuery, session: AsyncSession):
+    """Возврат к главному меню настроек"""
+    accounts = await get_accounts(session, user_id=callback.from_user.id)
+    
+    if not accounts:
+        await callback.answer("❌ Нет аккаунтов", show_alert=True)
+        return
+    
+    text = "<b>⚙️ Настройки аккаунтов</b>\n\nКакой аккаунт вы хотите настроить?"
+    
+    buttons = []
+    for acc in accounts:
+        buttons.append([InlineKeyboardButton(text=f"🔧 {acc.name}", callback_data=f"set_acc_{acc.id}")])
+    
+    kb = InlineKeyboardMarkup(inline_keyboard=buttons)
+    await callback.message.edit_text(text, reply_markup=kb, parse_mode="HTML")
+    await callback.answer()
